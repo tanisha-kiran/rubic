@@ -1,4 +1,4 @@
-# Matter Desk | Results for review
+# Rubic | Results for review
 
 ## What changed when the assistant used the revised evidence?
 

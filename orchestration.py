@@ -1,4 +1,4 @@
-"""Matched planning trials using the matter desk and public judgment library."""
+"""Matched planning trials using the Rubic and public judgment library."""
 import argparse
 import csv
 import json

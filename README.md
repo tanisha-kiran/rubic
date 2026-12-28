@@ -1,6 +1,6 @@
-# Matter Desk | VAIDH legal assistant
+# Rubic | VAIDH legal assistant
 
-[Two-page project report](Matter-Desk-Report.pdf) · [Measured results](RESULTS.md) · [Benchmark tables](results/combined.csv)
+[Two-page project report](Rubic-Report.pdf) · [Measured results](RESULTS.md) · [Benchmark tables](results/combined.csv)
 
 ## Start the application
 
@@ -42,7 +42,7 @@ python3 research_agent.py --data "$DATA" --model granite3.3:8b --question R01 --
 
 Run R01 and R02 using once, neighbors and adaptive. Each uses model-selected search terms, SQLite FTS5 on supplied public chunks and a verifier. Adaptive permits one verifier-triggered search and redraft. The trace records source IDs, decisions and generated findings. The offline experiment uses the actor and delivered document versions declared in the question fixture. It does not implement live event delivery, vector retrieval, persistent workflow memory or the common benchmark adapter yet. Independently check passage support before reporting research quality. Export reviewed results for submission.
 
-## Interactive local matter desk
+## Interactive local Rubic
 
 Run `python3 serve.py --data "$DATA"` and open http://127.0.0.1:8765. The actor selector is a local assessment control. Step through supplied events in order, inspect each actor's permitted documents, and ask a question with an installed model. The document view and timeline use persistent SQLite state. Select a different --state filename for an isolated fresh run. The event stepper exercises supplied event order manually rather than evaluating every milestone trigger. The same backend is available with `python3 workspace.py --data "$DATA" view` and `step`. The pilot viewer remains separate.
 

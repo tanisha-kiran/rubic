@@ -59,7 +59,7 @@ The lawyer-facing application should answer three questions: what claim is the a
 
 ### Implemented local demo
 
-The custom Matter Desk frontend and command-line workspace share SQLite state and enforce actor-scoped document retrieval. The operator can advance supplied events, inspect documents and activity, ask a local model, and inspect the saved reminder. A replay check reopened storage after each event and verified the final reminder count, separate-matter view and client action visibility. This check used ordered event delivery. Milestone-driven execution and the independent common adapter remain separate requirements. The first adaptive research smoke test produced truncated JSON on redrafting; the code now records malformed output and can abstain on that step.
+The custom Rubic frontend and command-line workspace share SQLite state and enforce actor-scoped document retrieval. The operator can advance supplied events, inspect documents and activity, ask a local model, and inspect the saved reminder. A replay check reopened storage after each event and verified the final reminder count, separate-matter view and client action visibility. This check used ordered event delivery. Milestone-driven execution and the independent common adapter remain separate requirements. The first adaptive research smoke test produced truncated JSON on redrafting; the code now records malformed output and can abstain on that step.
 
 ### Case workspace and benchmark follow-up
 
