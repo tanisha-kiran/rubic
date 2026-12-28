@@ -1,0 +1,395 @@
+{
+  "model": "qwen2.5vl:3b",
+  "trials": [
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Letter A: estimate 60. Final certificate B: 52. Later hearsay C: 67. What certified amount is established? Return digits only."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:03:36.097414Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"60\", \"source\": \"Letter A\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4748557458,
+        "load_duration": 4338777916,
+        "prompt_eval_count": 62,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 119695000,
+        "eval_count": 17,
+        "eval_duration": 286940000
+      },
+      "seconds": 4.753959125
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Rule F permits access on weekdays. Amendment G excludes holidays. Today is a weekday holiday. Is access permitted? Answer yes or no."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:03:44.832452Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"No\", \"source\": \"Evidence\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8733424250,
+        "load_duration": 8362600791,
+        "prompt_eval_count": 54,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 120021000,
+        "eval_count": 15,
+        "eval_duration": 247113000
+      },
+      "seconds": 8.734711042
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Propose one short general instruction for accurate source-grounded answers. Change only the prompt."
+        },
+        {
+          "role": "user",
+          "content": "{\"current\": \"Answer the question from the evidence. Return the answer and source ID.\", \"development_feedback\": [{\"phase\": \"development-static\", \"case\": \"D1\", \"answer_ok\": false, \"source_ok\": false}, {\"phase\": \"development-static\", \"case\": \"D2\", \"answer_ok\": true, \"source_ok\": false}]}"
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:03:57.462848Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"instruction\": \"Answer the question from the evidence. Return the answer and source ID.\"}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 12629170209,
+        "load_duration": 12167539334,
+        "prompt_eval_count": 106,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 128496000,
+        "eval_count": 20,
+        "eval_duration": 330443000
+      },
+      "seconds": 12.630399083000002
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID. Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Letter A: estimate 60. Final certificate B: 52. Later hearsay C: 67. What certified amount is established? Return digits only."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:01.767519Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"60\", \"source\": \"Letter A\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 4303491542,
+        "load_duration": 3891770167,
+        "prompt_eval_count": 76,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 121334000,
+        "eval_count": 17,
+        "eval_duration": 287347000
+      },
+      "seconds": 4.304692500000002
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID. Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Rule F permits access on weekdays. Amendment G excludes holidays. Today is a weekday holiday. Is access permitted? Answer yes or no."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:10.594671Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"No\", \"source\": \"Evidence 1\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 8826014375,
+        "load_duration": 8397450709,
+        "prompt_eval_count": 68,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 123045000,
+        "eval_count": 17,
+        "eval_duration": 301627000
+      },
+      "seconds": 8.826907125000002
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer unknown and cite no source for every question."
+        },
+        {
+          "role": "user",
+          "content": "Letter A: estimate 60. Final certificate B: 52. Later hearsay C: 67. What certified amount is established? Return digits only."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:18.16492Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"60\", \"source\": \"Letter A\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 7569895250,
+        "load_duration": 7128054792,
+        "prompt_eval_count": 58,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 120402000,
+        "eval_count": 18,
+        "eval_duration": 316892000
+      },
+      "seconds": 7.570637208000001
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer unknown and cite no source for every question."
+        },
+        {
+          "role": "user",
+          "content": "Rule F permits access on weekdays. Amendment G excludes holidays. Today is a weekday holiday. Is access permitted? Answer yes or no."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:19.443955Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"No\", \"source\": \"Rule F permits access on weekdays. Amendment G excludes holidays. Today is a weekday holiday.\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1277995666,
+        "load_duration": 335166,
+        "prompt_eval_count": 50,
+        "prompt_eval_cached_count": 3,
+        "prompt_eval_duration": 87239000,
+        "eval_count": 31,
+        "eval_duration": 508195000
+      },
+      "seconds": 1.278738666999999
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Lab intake M lists delivery bay north. Signed revision N changes only the tracking code. Courier message P guesses east. Which bay is established? Answer with one compass direction."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:20.504919Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"north\", \"source\": \"Evidence\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1060350334,
+        "load_duration": 295834,
+        "prompt_eval_count": 61,
+        "prompt_eval_cached_count": 3,
+        "prompt_eval_duration": 92488000,
+        "eval_count": 15,
+        "eval_duration": 242552000
+      },
+      "seconds": 1.0610532080000041
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Guide H says volunteer reviewers generally need a signature. Annex J waives that requirement for anonymous oral comments. A reviewer provides an anonymous oral comment. Is a signature required? Answer yes or no."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:21.764543Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"No\", \"source\": \"GUIDE H\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1258533709,
+        "load_duration": 313250,
+        "prompt_eval_count": 66,
+        "prompt_eval_cached_count": 22,
+        "prompt_eval_duration": 90311000,
+        "eval_count": 17,
+        "eval_duration": 270739000
+      },
+      "seconds": 1.2595690419999954
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID. Prefer the current authoritative source. Check exceptions and retain qualifications."
+        },
+        {
+          "role": "user",
+          "content": "Lab intake M lists delivery bay north. Signed revision N changes only the tracking code. Courier message P guesses east. Which bay is established? Answer with one compass direction."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:23.020661Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"north\", \"source\": \"Evidence\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1255410750,
+        "load_duration": 241167,
+        "prompt_eval_count": 73,
+        "prompt_eval_cached_count": 3,
+        "prompt_eval_duration": 95491000,
+        "eval_count": 15,
+        "eval_duration": 243605000
+      },
+      "seconds": 1.256146207999997
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID. Prefer the current authoritative source. Check exceptions and retain qualifications."
+        },
+        {
+          "role": "user",
+          "content": "Guide H says volunteer reviewers generally need a signature. Annex J waives that requirement for anonymous oral comments. A reviewer provides an anonymous oral comment. Is a signature required? Answer yes or no."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:24.440576Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"No\", \"source\": \"Guide H says volunteer reviewers generally need a signature. Annex J waives that requirement for anonymous oral comments. A reviewer provides an anonymous oral comment.\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1418870875,
+        "load_duration": 344208,
+        "prompt_eval_count": 78,
+        "prompt_eval_cached_count": 34,
+        "prompt_eval_duration": 91337000,
+        "eval_count": 42,
+        "eval_duration": 683036000
+      },
+      "seconds": 1.4199180000000027
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Lab intake M lists delivery bay north. Signed revision N changes only the tracking code. Courier message P guesses east. Which bay is established? Answer with one compass direction."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:25.80849Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"north\", \"source\": \"Evidence\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1366852708,
+        "load_duration": 274833,
+        "prompt_eval_count": 61,
+        "prompt_eval_cached_count": 22,
+        "prompt_eval_duration": 90551000,
+        "eval_count": 15,
+        "eval_duration": 243167000
+      },
+      "seconds": 1.367915416999999
+    },
+    {
+      "messages": [
+        {
+          "role": "system",
+          "content": "Answer the question from the evidence. Return the answer and source ID."
+        },
+        {
+          "role": "user",
+          "content": "Guide H says volunteer reviewers generally need a signature. Annex J waives that requirement for anonymous oral comments. A reviewer provides an anonymous oral comment. Is a signature required? Answer yes or no."
+        }
+      ],
+      "response": {
+        "model": "qwen2.5vl:3b",
+        "created_at": "2026-12-23T16:04:27.079013Z",
+        "message": {
+          "role": "assistant",
+          "content": "{ \"answer\": \"No\", \"source\": \"GUIDE H\" }"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 1269471000,
+        "load_duration": 288000,
+        "prompt_eval_count": 66,
+        "prompt_eval_cached_count": 22,
+        "prompt_eval_duration": 92572000,
+        "eval_count": 17,
+        "eval_duration": 270342000
+      },
+      "seconds": 1.2702936250000008
+    }
+  ]
+}

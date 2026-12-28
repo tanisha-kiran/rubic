@@ -1,0 +1,192 @@
+{
+  "model": "qwen3:8b",
+  "strategy": "adaptive",
+  "question": "R02",
+  "profile": "plain",
+  "trace": [
+    {
+      "event": "model",
+      "output": {
+        "search_query": "financial difficulty invalidates full-and-final settlement",
+        "vector_query": "E03",
+        "resource": "conclusions"
+      },
+      "input_tokens": 265,
+      "output_tokens": 31
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0037",
+        "sc-ab2a746e4d3deaf9:plain:0036",
+        "sc-ab2a746e4d3deaf9:plain:0004"
+      ]
+    },
+    {
+      "event": "vector_search",
+      "profile": "plain",
+      "query": "E03"
+    },
+    {
+      "event": "resource",
+      "id": "sc-ab2a746e4d3deaf9:conclusions"
+    },
+    {
+      "event": "model",
+      "output": {
+        "findings": [
+          {
+            "claim": "A full-and-final settlement may be invalidated if signed under financial duress.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0037"
+          },
+          {
+            "claim": "A no-dues certificate signed voluntarily ends payment disputes.",
+            "source_id": "matter-a-response:v2"
+          },
+          {
+            "claim": "Financial difficulty may not invalidate a full-and-final settlement if it was not under coercion.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0004"
+          }
+        ],
+        "uncertainty": "The evidence does not conclusively establish whether financial difficulty alone invalidates a full-and-final settlement without additional context."
+      },
+      "input_tokens": 4411,
+      "output_tokens": 162
+    },
+    {
+      "event": "model",
+      "output": {
+        "concern": "The draft findings and uncertainty section may be missing exceptions or contradictions from the evidence provided. Specifically, the claim that financial difficulty alone may not invalidate a full-and-final settlement is supported by the evidence, but the uncertainty section suggests that the evidence does not conclusively establish this. However, the evidence does provide context that financial difficulty may not invalidate a full-and-final settlement if it was not under coercion, which contradicts the uncertainty statement.",
+        "followup_query": "Is there a need to clarify the distinction between financial difficulty and coercion in the context of invalidating a full-and-final settlement based on the provided evidence?"
+      },
+      "input_tokens": 4512,
+      "output_tokens": 132
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0030",
+        "sc-ab2a746e4d3deaf9:plain:0037",
+        "sc-ab2a746e4d3deaf9:plain:0029"
+      ]
+    },
+    {
+      "event": "model",
+      "output": {
+        "findings": [
+          {
+            "claim": "A full-and-final settlement can be invalidated if signed under financial duress.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0037"
+          },
+          {
+            "claim": "Financial difficulty does not automatically invalidate a full-and-final settlement.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0036"
+          },
+          {
+            "claim": "A full-and-final settlement may be challenged if it was signed under coercion.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0004"
+          }
+        ],
+        "uncertainty": "The evidence does not conclusively establish whether financial difficulty alone invalidates a full-and-final settlement without additional context."
+      },
+      "input_tokens": 5148,
+      "output_tokens": 192
+    },
+    {
+      "event": "model",
+      "output": {
+        "supported": true,
+        "source": "sc-ab2a746e4d3deaf9:plain:0036"
+      },
+      "input_tokens": 1358,
+      "output_tokens": 32
+    },
+    {
+      "event": "claim_check",
+      "claim": "A full-and-final settlement can be invalidated if signed under financial duress.",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0037",
+        "sc-ab2a746e4d3deaf9:plain:0036",
+        "sc-ab2a746e4d3deaf9:plain:0004"
+      ],
+      "accepted": true,
+      "source": "sc-ab2a746e4d3deaf9:plain:0036"
+    },
+    {
+      "event": "model",
+      "output": {
+        "supported": true,
+        "source": "sc-ab2a746e4d3deaf9:plain:0036"
+      },
+      "input_tokens": 1339,
+      "output_tokens": 32
+    },
+    {
+      "event": "claim_check",
+      "claim": "Financial difficulty does not automatically invalidate a full-and-final settlement.",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0037",
+        "sc-ab2a746e4d3deaf9:plain:0036",
+        "sc-ab2a746e4d3deaf9:plain:0026"
+      ],
+      "accepted": true,
+      "source": "sc-ab2a746e4d3deaf9:plain:0036"
+    },
+    {
+      "event": "model",
+      "output": {
+        "supported": true,
+        "source": "sc-ab2a746e4d3deaf9:plain:0035"
+      },
+      "input_tokens": 1343,
+      "output_tokens": 32
+    },
+    {
+      "event": "claim_check",
+      "claim": "A full-and-final settlement may be challenged if it was signed under coercion.",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0030",
+        "sc-ab2a746e4d3deaf9:plain:0005",
+        "sc-ab2a746e4d3deaf9:plain:0035"
+      ],
+      "accepted": true,
+      "source": "sc-ab2a746e4d3deaf9:plain:0035"
+    },
+    {
+      "event": "finish",
+      "answer": {
+        "findings": [
+          {
+            "claim": "A full-and-final settlement can be invalidated if signed under financial duress.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0036"
+          },
+          {
+            "claim": "Financial difficulty does not automatically invalidate a full-and-final settlement.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0036"
+          },
+          {
+            "claim": "A full-and-final settlement may be challenged if it was signed under coercion.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0035"
+          }
+        ],
+        "uncertainty": "The evidence does not conclusively establish whether financial difficulty alone invalidates a full-and-final settlement without additional context."
+      },
+      "source_ids": [
+        "matter-a-petition:v1",
+        "matter-a-response:v2",
+        "matter-a-meeting:v2",
+        "sc-ab2a746e4d3deaf9:plain:0037",
+        "sc-ab2a746e4d3deaf9:plain:0036",
+        "sc-ab2a746e4d3deaf9:plain:0004",
+        "sc-ab2a746e4d3deaf9:plain:0000",
+        "sc-4e616e891a724755:plain:0000",
+        "sc-efbf193a24e75f12:plain:0008",
+        "sc-ab2a746e4d3deaf9:conclusions",
+        "sc-ab2a746e4d3deaf9:plain:0030",
+        "sc-ab2a746e4d3deaf9:plain:0029",
+        "sc-ab2a746e4d3deaf9:plain:0035"
+      ],
+      "stop": "bounded verification complete"
+    }
+  ]
+}

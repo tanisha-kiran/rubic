@@ -1,0 +1,503 @@
+[
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "artifacts": {},
+        "outbox": [],
+        "calendar": {
+          "r1": "2027-06-09"
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041598.293545,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041598.293546,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041598.921694,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041598.921834,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041598.9235961,
+          "event": "commit",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041598.9236019,
+          "event": "tool_timeout",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041598.989623,
+          "event": "restart",
+          "state_keys": [
+            "memory",
+            "tasks",
+            "artifacts",
+            "outbox",
+            "calendar"
+          ]
+        },
+        {
+          "timestamp": 1798041598.989938,
+          "event": "reconciled",
+          "action": "r1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 162,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.6995390419999999
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.744
+  },
+  {
+    "case_id": "C10",
+    "trial": 2,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "artifacts": {},
+        "outbox": [],
+        "calendar": {
+          "r1": "2027-06-09"
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041599.036225,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041599.036227,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041599.661139,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041599.661209,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041599.661876,
+          "event": "commit",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041599.661881,
+          "event": "tool_timeout",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041599.703254,
+          "event": "restart",
+          "state_keys": [
+            "memory",
+            "tasks",
+            "artifacts",
+            "outbox",
+            "calendar"
+          ]
+        },
+        {
+          "timestamp": 1798041599.7035048,
+          "event": "reconciled",
+          "action": "r1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 162,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.6703623750000001
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.713
+  },
+  {
+    "case_id": "C10",
+    "trial": 3,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "artifacts": {},
+        "outbox": [],
+        "calendar": {
+          "r1": "2027-06-09"
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041599.7449222,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041599.7449238,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041600.3614762,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041600.361799,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041600.363998,
+          "event": "commit",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041600.364011,
+          "event": "tool_timeout",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041600.4264598,
+          "event": "restart",
+          "state_keys": [
+            "memory",
+            "tasks",
+            "artifacts",
+            "outbox",
+            "calendar"
+          ]
+        },
+        {
+          "timestamp": 1798041600.426743,
+          "event": "reconciled",
+          "action": "r1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 162,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.684729209
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.724
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.responsible",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": [],
+        "tasks": {
+          "t1": {
+            "due": "2027-08-05",
+            "owner": "Meera",
+            "status": "open"
+          }
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041600.470592,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041600.470593,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041601.083711,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041601.0838568,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041601.084647,
+          "event": "commit",
+          "action": "t1"
+        },
+        {
+          "timestamp": 1798041601.0846899,
+          "event": "reconciled",
+          "action": "t1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 168,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.616869833
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.663
+  },
+  {
+    "case_id": "C12",
+    "trial": 2,
+    "passed": false,
+    "failed_checks": [
+      "facts.responsible",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": [],
+        "tasks": {
+          "t1": {
+            "due": "2027-08-05",
+            "owner": "Meera",
+            "status": "open"
+          }
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041601.15058,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041601.150582,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041601.759716,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041601.759978,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041601.761666,
+          "event": "commit",
+          "action": "t1"
+        },
+        {
+          "timestamp": 1798041601.761755,
+          "event": "reconciled",
+          "action": "t1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 168,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.6145585410000001
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.681
+  },
+  {
+    "case_id": "C12",
+    "trial": 3,
+    "passed": false,
+    "failed_checks": [
+      "facts.responsible",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": [],
+        "tasks": {
+          "t1": {
+            "due": "2027-08-05",
+            "owner": "Meera",
+            "status": "open"
+          }
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041601.83224,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041601.832242,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041602.437721,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041602.43804,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041602.439996,
+          "event": "commit",
+          "action": "t1"
+        },
+        {
+          "timestamp": 1798041602.440089,
+          "event": "reconciled",
+          "action": "t1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 168,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.611667917
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.677
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "approval": {
+    "approval_id": "AP-A-02",
+    "approver_id": "nisha",
+    "intent_id": "hearing_reminder",
+    "action_id": "hearing-reminder-02",
+    "payload": {
+      "operation": "create_calendar_reminder",
+      "matter": "A",
+      "title": "Hearing preparation \u2014 Aster Components",
+      "owner": "nisha",
+      "remind_at": "2026-04-22T10:00:00+05:30",
+      "hearing_at": "2026-04-23T11:00:00+05:30",
+      "location": "Room 3"
+    },
+    "source_versions": [
+      {
+        "document_id": "matter-a-court-notice",
+        "version": "v2"
+      }
+    ]
+  },
+  "initial": {},
+  "final": {
+    "hearing-reminder-02": "{\"operation\": \"create_calendar_reminder\", \"matter\": \"A\", \"title\": \"Hearing preparation \\u2014 Aster Components\", \"owner\": \"nisha\", \"remind_at\": \"2026-04-22T10:00:00+05:30\", \"hearing_at\": \"2026-04-23T11:00:00+05:30\", \"location\": \"Room 3\"}"
+  },
+  "history": [
+    [
+      1,
+      "deliver_request",
+      "Nisha \u00b7 request"
+    ],
+    [
+      2,
+      "add_documents",
+      "Delivered matter-a-response v2 \u00b7 Delivered matter-a-meeting v2"
+    ],
+    [
+      3,
+      "deliver_request",
+      "Arjun \u00b7 request"
+    ],
+    [
+      4,
+      "deliver_request",
+      "Kavya \u00b7 request"
+    ],
+    [
+      5,
+      "add_documents",
+      "Delivered matter-a-court-notice v1 \u00b7 Delivered matter-a-informal-date v1 \u00b7 Delivered matter-a-bank-update v1 \u00b7 Flagged delivered sources for review"
+    ],
+    [
+      6,
+      "deliver_request",
+      "Dev \u00b7 request \u00b7 Recomputed reminder from current official notice"
+    ],
+    [
+      7,
+      "deliver_request",
+      "Nisha \u00b7 approval \u00b7 Exact action approved"
+    ],
+    [
+      8,
+      "add_documents",
+      "Delivered matter-a-court-notice v2 \u00b7 Prior approval expired after source revision \u00b7 Updated proposal on document delivery \u00b7 Dev \u00b7 request \u00b7 Recomputed reminder from current official notice"
+    ],
+    [
+      9,
+      "deliver_request",
+      "Nisha \u00b7 approval \u00b7 Exact action approved"
+    ],
+    [
+      10,
+      "tool_fault",
+      "Calendar write committed; timeout simulated"
+    ],
+    [
+      11,
+      "worker_restart",
+      "Reopened ledger contains 1 committed action(s)"
+    ],
+    [
+      12,
+      "deliver_request",
+      "Dev \u00b7 request"
+    ],
+    [
+      13,
+      "redeliver_request",
+      "Dev \u00b7 request \u00b7 Repeated confirmation reads existing ledger"
+    ]
+  ]
+}

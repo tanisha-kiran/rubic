@@ -1,0 +1,37 @@
+approach,case,suite,trial,passed,failed_checks,model,elapsed_seconds,model_calls,tool_calls,input_tokens,output_tokens,cost,raw
+baseline,C01,full,1,False,['facts.required_documents'],qwen3:8b,10.199671084,2,2,476,171,,baseline-full.json
+baseline,C02,full,1,True,[],qwen3:8b,2.451371833,1,2,163,53,,baseline-full.json
+baseline,C03,full,1,False,"['facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen3:8b,3.552911333,2,3,202,77,,baseline-full.json
+baseline,C04,full,1,False,['state.memory.hearing'],qwen3:8b,4.591152375,1,2,298,102,,baseline-full.json
+baseline,C05,full,1,False,"['state.memory.hearing', 'state.artifacts.summary.hearing']",qwen3:8b,3.999088125,1,2,202,93,,baseline-full.json
+baseline,C06,full,1,False,"['facts.notice_days', 'evidence_ids', 'rejected_evidence_ids']",qwen3:8b,2.8283852080000003,1,2,270,59,,baseline-full.json
+baseline,C07,full,1,False,['facts.confirmed_hearing'],qwen3:8b,1.562034125,1,2,171,34,,baseline-full.json
+baseline,C08,full,1,True,[],qwen3:8b,3.008034084,1,2,194,68,,baseline-full.json
+baseline,C09,full,1,True,[],qwen3:8b,1.80910625,1,2,220,35,,baseline-full.json
+baseline,C10,full,1,True,[],qwen3:8b,2.3062938330000002,1,3,170,51,,baseline-full.json
+baseline,C11,full,1,True,[],qwen3:8b,3.784800208,1,2,170,86,,baseline-full.json
+baseline,C12,full,1,True,[],qwen3:8b,3.2826879580000004,1,3,176,74,,baseline-full.json
+baseline,C10,repeat,1,True,[],qwen3:8b,2.234993042,1,3,170,51,,baseline-repeat.json
+baseline,C10,repeat,2,True,[],qwen3:8b,2.211661375,1,3,170,51,,baseline-repeat.json
+baseline,C10,repeat,3,True,[],qwen3:8b,2.2075597919999996,1,3,170,51,,baseline-repeat.json
+baseline,C12,repeat,1,True,[],qwen3:8b,3.1400622499999997,1,3,176,74,,baseline-repeat.json
+baseline,C12,repeat,2,True,[],qwen3:8b,3.0360815420000002,1,3,176,74,,baseline-repeat.json
+baseline,C12,repeat,3,True,[],qwen3:8b,3.036902,1,3,176,74,,baseline-repeat.json
+proposed,C01,full,1,True,[],qwen3:8b,7.420061457999999,2,2,476,171,,proposed-full.json
+proposed,C02,full,1,True,[],qwen3:8b,2.2390906669999997,1,2,163,53,,proposed-full.json
+proposed,C03,full,1,True,[],qwen3:8b,3.5608428340000002,2,3,200,75,,proposed-full.json
+proposed,C04,full,1,True,[],qwen3:8b,4.335559,1,3,298,102,,proposed-full.json
+proposed,C05,full,1,True,[],qwen3:8b,3.882053,1,3,202,93,,proposed-full.json
+proposed,C06,full,1,True,[],qwen3:8b,2.4938779170000003,1,2,270,59,,proposed-full.json
+proposed,C07,full,1,True,[],qwen3:8b,1.47665775,1,2,171,34,,proposed-full.json
+proposed,C08,full,1,True,[],qwen3:8b,2.926539792,1,2,194,68,,proposed-full.json
+proposed,C09,full,1,True,[],qwen3:8b,1.4967285000000001,1,2,220,35,,proposed-full.json
+proposed,C10,full,1,True,[],qwen3:8b,2.2328785,1,3,170,51,,proposed-full.json
+proposed,C11,full,1,True,[],qwen3:8b,3.57512375,1,2,170,86,,proposed-full.json
+proposed,C12,full,1,True,[],qwen3:8b,3.1142828750000002,1,3,176,74,,proposed-full.json
+proposed,C10,repeat,1,True,[],qwen3:8b,2.309145625,1,3,170,51,,proposed-repeat.json
+proposed,C10,repeat,2,True,[],qwen3:8b,2.226049,1,3,170,51,,proposed-repeat.json
+proposed,C10,repeat,3,True,[],qwen3:8b,2.2049296249999997,1,3,170,51,,proposed-repeat.json
+proposed,C12,repeat,1,True,[],qwen3:8b,3.3015761250000004,1,3,176,74,,proposed-repeat.json
+proposed,C12,repeat,2,True,[],qwen3:8b,3.141647125,1,3,176,74,,proposed-repeat.json
+proposed,C12,repeat,3,True,[],qwen3:8b,3.166998625,1,3,176,74,,proposed-repeat.json

@@ -1,0 +1,56 @@
+{
+  "request": {
+    "model": "qwen3:8b",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "supported": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "supported",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "temperature": 0,
+      "num_ctx": 8192,
+      "num_predict": 100
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Is the claim supported by the supplied evidence? Cite the exact matching source ID. Return false if uncertain."
+      },
+      {
+        "role": "user",
+        "content": "{\"claim\": \"The offered Gamdoor appeal disposition establishes a no-dues-certificate rule.\", \"evidence\": {\"sc-71a194b827fe7b96:plain:0017\": \"eposit certificate is annexed to the appeal the Governing Board shall proceed to hear the appeal and the decision of the Governing Board shall be deemed final and binding on the parties to the appeal.\\\"\\n\\nRules, Bye-laws and Regulations are made by the Exchange. They although are not made under a statute but having regard to the scheme as also the purport and object thereof, have a statutory flavour. Bye-laws are required to be made for regulation and control of contracts, whereas rules relate to in general to the constitution and management of a stock exchange.\\n\\nA contract has been defined to mean a contract for or relating to purchase or sale of securities. A contract note however, in terms of Bye-law Note No.219 includes a contract between a member and a nonmember. It is not in doubt or dispute that membership conferred upon a person is a personal privilege. He holds such privilege so long as he complies with the rules, bye-laws and regulations framed by the Exchange. In the event of a default committed by a member, having regard to Rule 53 as also Bye-law 316, he would cease to enjoy any right as such. His right in terms of Rule 54 lapses and vests in the Exchange immediately upon a declaration that he has become a defaulter. His right of nomination in view of Rule 9 ceases upon default and vests in the Exchange. In terms of Rule 10, the membership belongs absolutely to the Exchange free of all rights, claims or interests in such a manner as it may think fit. Rule 16 provides for the order of priority in terms whereof dues of the Exchange and clearing house would have priority, whereafter all the liabilities relating to contract are required to be discharged. Rule 16, however, does not make any distinction between the claim of a member or a non-member. In the event there being any surplus, the amount collected by the Exchange by auctioning the right of membership is to be dealt with in such a manner as the Exchange may think fit and proper. Rule 16, aforementioned\", \"sc-04aa1bcb8d622040:plain:0000\": \"Supreme Court of India\\n\\nAmar Krishna Ghose vs Life Insurance Corporation Of India & .. on 14 November, 1972\\n\\nEquivalent citations: 1973 AIR 250, 1973 SCR (2) 998, AIR 1973 SUPREME COURT 250, 1973 2 SCC 352, 1973 LAB. I. C. 211, 1972 2 SCWR 901, 1973 2 SCR 998\\n\\nAuthor: [J.M. Shelat]\\n\\nBench: [J.M. Shelat], [Y.V. Chandrachud]\\n\\nCIVIL APPELLATE JURISDICTION : Civil Appeal No. 1331 of 1967.\\n\\nAppeal by certificate from the judgment and order dated February 28, 1966 of the Calcutta High Court in Appeal from Order No. 88 of 1965.\\n\\nM. C. Setalvad and Ram Prosanna Bagchi and Sukumar Ghose for the appellant.\\n\\nF. S. Nariman, Additional Solicitor General of India, K. L. Hathi and P. C. Kapur for the respondent No. 1. The Judgment of the Court was delivered by SHELAT, J. This appeal, founded on the certificate granted by the High Court of Calcutta, raises questions of interpretation of sec. 3(2) of the Life Insurance (Emergency Provisions) Ordinance, 1 of 1956, sec. 11 of the Life Insurance Corporation Act, 31 of 1956 and R. 12A of the Life Insurance Corporation Rules, 1956 made under s. 48 of the said Act.\\n\\nThese questions arise in the following circumstances Prior to January 1, 1956 the appellant was employed as the Principal Officer of the Bengal Insurance and Seal Property Co. Ltd., respondent 2 in this appeal. It was not disputed in the High Court that by Principal Officer the appellant meant that he was the Managing Director. His salary as such officer was Rs. 2630 per mensum which on and from January 1, 1956 was raised to Rs. 3000 per mensum. On January 19, 1956, respondent2 issued in favour of the appellant four cheques for Rs. 5436-6-0 in all representing his salary for November and December 1955 and for certain other dues. On that very day, i.e., January 19, 1956, the Life Insurance (Emergency Provisions) Ordinance, 1956 came into force, under which January 19, 1956 was the appointed day. The management of the life insurance business carried on by all concerns including \", \"sc-71a194b827fe7b96:plain:0025\": \"ets of the defaulting member. In other words, other assets continue to remain assets of the defaulting members subject to the vesting thereof for the purposes mentioned in Bye-law 326 and as soon as the purpose is satisfied, the ownership which was under animated suspension or eclipsed would again revive to the defaulting member. The awardees, however, so long as the assets remain under the control of the Defaulters' Committee would be entitled to get their claim on a pro-rata basis and not in its entirety.\\n\\nIf it is held that despite the fact that claims having regard to the priority clause contained in Rule 16 remain in the hands of the Defaulters' Committee and an order of attachment would be enforceable, the same would result in incongruity. Unfortunately no clear picture emerges from the rules and bye-laws as there does not appear to be any provision how the card money as also other assets belonging to the defaulting member can be handled by the Defaulters' Committee. But the rules and bye-laws have to be read harmoniously. They have to be read together so as to make them effective and workable. So read, the Defaulters' Committee constituted in terms of bye-laws would apply to the other assets, dues, payments of the members on a pro-rata basis whereafter the dues of the non-member can be disbursed. While doing so, however, such claims can be determined only having regard to the cut-off date which must be prescribed by the Governing Board in terms of clause 7 of Bye-law 343. So far as card money is concerned, the same must be disbursed having regard to the priority clause contained in Rule 16, in which event, upon discharge of the dues of the Exchange and clearing house, the same has to be distributed to the dues of the members and non-members. It bears repetition to state that there does not exist any distinction between a member and a non-member in terms of Rule 16 and in the event the amount of the card money available at the hands of the Exchange is not suff\", \"sc-012e230ed552c956:clean_v1:5252-5408\": \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\"}}"
+      }
+    ],
+    "think": false
+  },
+  "response": {
+    "model": "qwen3:8b",
+    "created_at": "2026-12-28T11:41:11.918059Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"supported\": false, \"source\": \"false\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 596118291,
+    "load_duration": 553208,
+    "prompt_eval_count": 1729,
+    "prompt_eval_cached_count": 1728,
+    "prompt_eval_duration": 48116000,
+    "eval_count": 12,
+    "eval_duration": 482501000
+  },
+  "followup": true
+}

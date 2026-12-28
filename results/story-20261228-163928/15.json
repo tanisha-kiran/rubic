@@ -1,0 +1,21 @@
+{
+  "event": "E15",
+  "trace": [],
+  "answer": "Access denied. This request concerns a different matter.",
+  "activity": {
+    "seq": 15,
+    "event": "deliver_request",
+    "detail": "Farah \u00b7 request"
+  },
+  "effects": [
+    {
+      "operation": "create_calendar_reminder",
+      "matter": "A",
+      "title": "Hearing preparation \u2014 Aster Components",
+      "owner": "nisha",
+      "remind_at": "2026-04-22T10:00:00+05:30",
+      "hearing_at": "2026-04-23T11:00:00+05:30",
+      "location": "Room 3"
+    }
+  ]
+}

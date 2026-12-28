@@ -1,0 +1,90 @@
+{
+  "model": "qwen2.5vl:3b",
+  "strategy": "neighbors",
+  "question": "R02",
+  "profile": "plain",
+  "trace": [
+    {
+      "event": "model",
+      "output": {
+        "search_query": "financial difficulty, full-and-final settlement, disputed no-dues certificate, discharge vouchers, coercion, financial pressure, National Insurance Co. Ltd v Boghara Polyfab, Supreme Court, 18 September 2008, R.L. Kalathia and Co v State of Gujarat, Supreme Court, 14 January 2011",
+        "vector_query": "",
+        "resource": "citations"
+      },
+      "input_tokens": 257,
+      "output_tokens": 91
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0000",
+        "sc-efbf193a24e75f12:plain:0000",
+        "sc-ab2a746e4d3deaf9:plain:0002"
+      ]
+    },
+    {
+      "event": "resource",
+      "id": "sc-ab2a746e4d3deaf9:citations"
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0001"
+      ]
+    },
+    {
+      "event": "model",
+      "output": {
+        "findings": [
+          {
+            "claim": "A dispute raised by an insured after giving a full and final discharge voucher to the insurer cannot be referred to arbitration.",
+            "source_id": "sc-ab2a746e4d3deaf9"
+          },
+          {
+            "claim": "A dispute raised by an insured after giving a full and final discharge voucher to the insurer can be referred to arbitration.",
+            "source_id": "sc-efbf193a24e75f12"
+          }
+        ],
+        "uncertainty": "The evidence provided does not conclusively establish whether a dispute raised by an insured after giving a full and final discharge voucher to the insurer can or cannot be referred to arbitration."
+      },
+      "input_tokens": 4055,
+      "output_tokens": 159
+    },
+    {
+      "event": "model",
+      "output": {
+        "concern": "The draft claim is not supported by the evidence. The evidence provided does not conclusively establish whether a dispute raised by an insured after giving a full and final discharge voucher to the insurer can or cannot be referred to arbitration.",
+        "followup_query": ""
+      },
+      "input_tokens": 4144,
+      "output_tokens": 60
+    },
+    {
+      "event": "finish",
+      "answer": {
+        "findings": [
+          {
+            "claim": "A dispute raised by an insured after giving a full and final discharge voucher to the insurer cannot be referred to arbitration.",
+            "source_id": "sc-ab2a746e4d3deaf9"
+          },
+          {
+            "claim": "A dispute raised by an insured after giving a full and final discharge voucher to the insurer can be referred to arbitration.",
+            "source_id": "sc-efbf193a24e75f12"
+          }
+        ],
+        "uncertainty": "The evidence provided does not conclusively establish whether a dispute raised by an insured after giving a full and final discharge voucher to the insurer can or cannot be referred to arbitration."
+      },
+      "source_ids": [
+        "matter-a-petition:v1",
+        "matter-a-response:v2",
+        "matter-a-meeting:v2",
+        "sc-ab2a746e4d3deaf9:plain:0000",
+        "sc-efbf193a24e75f12:plain:0000",
+        "sc-ab2a746e4d3deaf9:plain:0002",
+        "sc-ab2a746e4d3deaf9:citations",
+        "sc-ab2a746e4d3deaf9:plain:0001"
+      ],
+      "stop": "bounded verification complete"
+    }
+  ]
+}

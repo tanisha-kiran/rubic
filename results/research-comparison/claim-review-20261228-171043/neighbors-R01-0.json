@@ -1,0 +1,56 @@
+{
+  "request": {
+    "model": "qwen3:8b",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "supported": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "supported",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "temperature": 0,
+      "num_ctx": 8192,
+      "num_predict": 100
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Is the claim supported by the supplied evidence? Cite the exact matching source ID. Return false if uncertain."
+      },
+      {
+        "role": "user",
+        "content": "{\"claim\": \"The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim.\", \"evidence\": {\"sc-efbf193a24e75f12:plain:0008\": \"aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\\\"\\n\\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \\\"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\\\"\\n\\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \\\"No Due Certificate\\\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \\\"No Due Certificate\\\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \\\"No-claim Certificate\\\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad\", \"sc-efbf193a24e75f12:plain:0007\": \"be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\\\"\\n\\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\\n\\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\\n\\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\\\"\\n\\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the\", \"sc-ab2a746e4d3deaf9:plain:0029\": \" Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given under coercion and duress. This Court following Reshmi Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.\\n\\n24. We thus find that the cases referred fall under two categories. The cases relied on by the appellant are of one category where the court after considering the facts, found that there was a full and final settlement resulting in accord and satisfaction, and there was no substance in the allegations of coercion/ undue influence. Consequently, this Court held that there could be no reference of any dispute to arbitration. The decisions in Nav Bharat and Nathani Steels are cases falling under this category where there were bilateral negotiated settlements of pending disputes, such settlements having been reduced to writing either in the presence of witnesses or otherwise. P.K. Ramaiah is a case where the contract was performed and there was a full and final settlement and satisfaction resulting in discharge of the contract. It also falls under this category. The cases relied on by the respondent fall under a different category where the court found some substance in the contention of the claimants that `no due/claim certificates', or `full and final settlement Discharge Vouchers' were insisted and taken (either in a printed format or otherwise) as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the app\", \"sc-012e230ed552c956:clean_v1:5252-5408\": \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\"}}"
+      }
+    ],
+    "think": false
+  },
+  "response": {
+    "model": "qwen3:8b",
+    "created_at": "2026-12-28T11:41:10.690755Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"supported\": true, \"source\": \"sc-efbf193a24e75f12:plain:0008\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1566024500,
+    "load_duration": 562041,
+    "prompt_eval_count": 1442,
+    "prompt_eval_cached_count": 1441,
+    "prompt_eval_duration": 47893000,
+    "eval_count": 34,
+    "eval_duration": 1404867000
+  },
+  "followup": true
+}

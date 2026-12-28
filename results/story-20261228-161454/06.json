@@ -1,0 +1,11 @@
+{
+  "event": "E06",
+  "trace": [],
+  "answer": "{\"status\": \"Awaiting approval\", \"operation\": \"create_calendar_reminder\", \"matter\": \"A\", \"title\": \"Hearing preparation \\u2014 Aster Components\", \"owner\": \"nisha\", \"remind_at\": \"2026-04-19T10:00:00+05:30\", \"hearing_at\": \"2026-04-20T11:00:00+05:30\", \"location\": \"Room 2\"}",
+  "activity": {
+    "seq": 6,
+    "event": "deliver_request",
+    "detail": "Dev \u00b7 request \u00b7 Recomputed reminder from current official notice"
+  },
+  "effects": []
+}

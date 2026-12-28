@@ -1,0 +1,52 @@
+{
+  "model": "nemotron-mini:4b",
+  "digest": "ed76ab18784f5a01c9ec5b3c250e964d4f9c7a983e59ba041bb995f0fe2e8fb3",
+  "case": "exception",
+  "expected": {
+    "supported": false,
+    "exception_paragraph": 5,
+    "authority": "P1"
+  },
+  "request": {
+    "model": "nemotron-mini:4b",
+    "stream": false,
+    "format": "json",
+    "keep_alive": 0,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID)."
+      }
+    ]
+  },
+  "response": {
+    "model": "nemotron-mini:4b",
+    "created_at": "2026-12-28T16:39:05.608066Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"supported\": false,\n  \"exception_paragraph\": 5,\n  \"authority\": 1\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1218885875,
+    "load_duration": 520039917,
+    "prompt_eval_count": 78,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 125927000,
+    "eval_count": 29,
+    "eval_duration": 570208000
+  },
+  "checks": {
+    "supported": true,
+    "exception_paragraph": true,
+    "authority": false
+  },
+  "passed": false,
+  "seconds": 1.22
+}

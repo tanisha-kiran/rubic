@@ -1,0 +1,10 @@
+{
+  "event": "E09",
+  "trace": [],
+  "activity": {
+    "seq": 9,
+    "event": "deliver_request",
+    "detail": "Nisha \u00b7 approval \u00b7 Exact action approved"
+  },
+  "effects": []
+}

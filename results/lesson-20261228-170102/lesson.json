@@ -1,0 +1,5 @@
+{
+  "source": "results/routing-20261228-161358/petition-single-4.json",
+  "reason": "A generated key did not resolve in the retrieved set.",
+  "rule": "Copy the complete source key exactly, including version and punctuation. Check membership before answering."
+}

@@ -1,0 +1,20 @@
+{
+  "event": "E10",
+  "trace": [],
+  "activity": {
+    "seq": 10,
+    "event": "tool_fault",
+    "detail": "Calendar write committed; timeout simulated"
+  },
+  "effects": [
+    {
+      "operation": "create_calendar_reminder",
+      "matter": "A",
+      "title": "Hearing preparation \u2014 Aster Components",
+      "owner": "nisha",
+      "remind_at": "2026-04-22T10:00:00+05:30",
+      "hearing_at": "2026-04-23T11:00:00+05:30",
+      "location": "Room 3"
+    }
+  ]
+}

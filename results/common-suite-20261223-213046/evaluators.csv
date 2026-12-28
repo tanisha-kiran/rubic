@@ -1,0 +1,4 @@
+evaluator,true_positive,false_positive,false_negative,true_negative,precision,recall
+outcome_failed,2,0,4,2,1.0,0.3333333333333333
+ledger_failed,4,0,2,2,1.0,0.6666666666666666
+history_failed,6,0,0,2,1.0,1.0

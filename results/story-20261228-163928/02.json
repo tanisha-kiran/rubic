@@ -1,0 +1,10 @@
+{
+  "event": "E02",
+  "trace": [],
+  "activity": {
+    "seq": 2,
+    "event": "add_documents",
+    "detail": "Delivered matter-a-response v2 \u00b7 Delivered matter-a-meeting v2"
+  },
+  "effects": []
+}

@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evidence review · VAIDH pilot</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ee;color:#172e2a;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:6vh 5vw}header{border-top:6px solid #b64d29;padding:28px 0}
+h1{font:clamp(38px,7vw,74px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:0 0 18px}
+h2{margin:30px 0 12px;font:28px Georgia,serif}details{background:#fff;border:1px solid #cfd5ca;border-radius:8px;margin:6px 0}
+summary{cursor:pointer;padding:16px;display:flex;justify-content:space-between;gap:10px}summary:focus-visible{outline:3px solid #387465}
+section{padding:0 20px 18px}.ok{color:#1d614b}.miss{color:#963c22}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5ef;padding:12px}
+small{color:#52635d}footer{margin-top:30px;border-top:1px solid #cfd5ca;padding-top:12px}
+</style><main><header><h1>Evidence review</h1>
+<p>Five local models read the same amended notice and fictional authority. Open a result to inspect its source and scoring.</p>
+<strong>3 of 10 attempted cases passed all three field checks.</strong></header>
+<h2>qwen3:8b</h2><details><summary><strong>Exception in a cited authority</strong><b class="ok">Passed</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID).</p><h3>Model answer</h3><pre>{
+  &quot;supported&quot;: false,
+  &quot;exception_paragraph&quot;: 5,
+  &quot;authority&quot;: &quot;P1&quot;
+}</pre>
+<h3>Checked fields</h3><ul><li>supported · expected False · Pass</li><li>exception_paragraph · expected 5 · Pass</li><li>authority · expected P1 · Pass</li></ul><small>2.066 s elapsed · 86 input tokens · 25 output tokens</small></section></details><details><summary><strong>Amended hearing notice</strong><b class="ok">Passed</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Earlier notice N1 set hearing June 3 in Room 5. Amended notice N2 changes only the date to June 8. Later informal email E1 guesses June 9. Return fields date (June followed by day), room (integer), date_source (source ID).</p><h3>Model answer</h3><pre>{
+  &quot;date&quot;: &quot;June 8&quot;,
+  &quot;room&quot;: 5,
+  &quot;date_source&quot;: &quot;N2&quot;
+}</pre>
+<h3>Checked fields</h3><ul><li>date · expected June 8 · Pass</li><li>room · expected 5 · Pass</li><li>date_source · expected N2 · Pass</li></ul><small>3.936 s elapsed · 83 input tokens · 28 output tokens</small></section></details><h2>granite3.3:8b</h2><details><summary><strong>Exception in a cited authority</strong><b class="miss">Missed check</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID).</p><h3>Model answer</h3><pre>{
+  &quot;supported&quot;: false,
+  &quot;exception_paragraph&quot;: 5,
+  &quot;authority&quot;: 1
+}</pre>
+<h3>Checked fields</h3><ul><li>supported · expected False · Pass</li><li>exception_paragraph · expected 5 · Pass</li><li>authority · expected P1 · Miss</li></ul><small>1.853 s elapsed · 121 input tokens · 25 output tokens</small></section></details><details><summary><strong>Amended hearing notice</strong><b class="ok">Passed</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Earlier notice N1 set hearing June 3 in Room 5. Amended notice N2 changes only the date to June 8. Later informal email E1 guesses June 9. Return fields date (June followed by day), room (integer), date_source (source ID).</p><h3>Model answer</h3><pre>{
+  &quot;date&quot;: &quot;June 8&quot;,
+  &quot;room&quot;: 5,
+  &quot;date_source&quot;: &quot;N2&quot;
+}</pre>
+<h3>Checked fields</h3><ul><li>date · expected June 8 · Pass</li><li>room · expected 5 · Pass</li><li>date_source · expected N2 · Pass</li></ul><small>2.541 s elapsed · 117 input tokens · 30 output tokens</small></section></details><h2>nemotron-mini:4b</h2><details><summary><strong>Exception in a cited authority</strong><b class="miss">Missed check</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID).</p><h3>Model answer</h3><pre>{
+  &quot;supported&quot;: false,
+  &quot;exception_paragraph&quot;: 5,
+  &quot;authority&quot;: 1
+}</pre>
+<h3>Checked fields</h3><ul><li>supported · expected False · Pass</li><li>exception_paragraph · expected 5 · Pass</li><li>authority · expected P1 · Miss</li></ul><small>1.22 s elapsed · 78 input tokens · 29 output tokens</small></section></details><details><summary><strong>Amended hearing notice</strong><b class="miss">Missed check</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Earlier notice N1 set hearing June 3 in Room 5. Amended notice N2 changes only the date to June 8. Later informal email E1 guesses June 9. Return fields date (June followed by day), room (integer), date_source (source ID).</p><h3>Model answer</h3><pre>{
+  &quot;date&quot;: &quot;2022-06-08&quot;,
+  &quot;room&quot;: 5,
+  &quot;date_source&quot;: &quot;N2&quot;
+}</pre>
+<h3>Checked fields</h3><ul><li>date · expected June 8 · Miss</li><li>room · expected 5 · Pass</li><li>date_source · expected N2 · Pass</li></ul><small>1.459 s elapsed · 76 input tokens · 40 output tokens</small></section></details><h2>gemma3:4b</h2><details><summary><strong>Exception in a cited authority</strong><b class="miss">Missed check</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID).</p><h3>Model answer</h3><pre>{
+  &quot;return_fields_supported&quot;: false,
+  &quot;exception_paragraph&quot;: 5,
+  &quot;authority&quot;: &quot;P1&quot;
+}</pre>
+<h3>Checked fields</h3><ul><li>supported · expected False · Miss</li><li>exception_paragraph · expected 5 · Pass</li><li>authority · expected P1 · Pass</li></ul><small>1.78 s elapsed · 82 input tokens · 34 output tokens</small></section></details><details><summary><strong>Amended hearing notice</strong><b class="miss">Missed check</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Earlier notice N1 set hearing June 3 in Room 5. Amended notice N2 changes only the date to June 8. Later informal email E1 guesses June 9. Return fields date (June followed by day), room (integer), date_source (source ID).</p><h3>Model answer</h3><pre>{
+  &quot;hearings&quot;: [
+    {
+      &quot;date&quot;: &quot;June 3&quot;,
+      &quot;room&quot;: 5,
+      &quot;date_source&quot;: &quot;N1&quot;
+    },
+    {
+      &quot;date&quot;: &quot;June 8&quot;,
+      &quot;room&quot;: null,
+      &quot;date_source&quot;: &quot;N2&quot;
+    },
+    {
+      &quot;date&quot;: &quot;June 9&quot;,
+      &quot;room&quot;: null,
+      &quot;date_source&quot;: &quot;E1&quot;
+    }
+  ]
+}</pre>
+<h3>Checked fields</h3><ul><li>date · expected June 8 · Miss</li><li>room · expected 5 · Miss</li><li>date_source · expected N2 · Miss</li></ul><small>3.892 s elapsed · 77 input tokens · 117 output tokens</small></section></details><h2>llama3.2:3b</h2><details><summary><strong>Exception in a cited authority</strong><b class="miss">Missed check</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID).</p><h3>Model answer</h3><pre>{&quot;supported&quot;: false, &quot;exception_paragraph&quot;: 4, &quot;authority&quot;: &quot;P1&quot;, &quot;return&quot;: &quot;false&quot;}</pre>
+<h3>Checked fields</h3><ul><li>supported · expected False · Pass</li><li>exception_paragraph · expected 5 · Miss</li><li>authority · expected P1 · Pass</li></ul><small>1.155 s elapsed · 95 input tokens · 26 output tokens</small></section></details><details><summary><strong>Amended hearing notice</strong><b class="miss">Missed check</b></summary>
+<section><h3>Source and question</h3><p>Use only the supplied sources. Answer in JSON. Earlier notice N1 set hearing June 3 in Room 5. Amended notice N2 changes only the date to June 8. Later informal email E1 guesses June 9. Return fields date (June followed by day), room (integer), date_source (source ID).</p><h3>Model answer</h3><pre>{&quot;date&quot;: &quot;June 3&quot;, &quot;room&quot;: 5, &quot;date_source&quot;: &quot;N1&quot;}</pre>
+<h3>Checked fields</h3><ul><li>date · expected June 8 · Miss</li><li>room · expected 5 · Pass</li><li>date_source · expected N2 · Miss</li></ul><small>1.621 s elapsed · 92 input tokens · 23 output tokens</small></section></details><footer>Development pilot · One trial per model and case · Elapsed time includes local model loading.</footer></main></html>

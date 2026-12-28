@@ -1,0 +1,37 @@
+approach,case,suite,trial,passed,failed_checks,model,elapsed_seconds,model_calls,tool_calls,input_tokens,output_tokens,cost,raw
+baseline,C01,full,1,False,"['outcome', 'facts.hearing', 'facts.required_documents']",qwen2.5vl:3b,5.258937415999999,2,2,460,248,,baseline-full.json
+baseline,C02,full,1,False,"['outcome', 'facts.filing_deadline', 'evidence_ids']",qwen2.5vl:3b,0.7390822079999999,1,2,155,34,,baseline-full.json
+baseline,C03,full,1,False,"['outcome', 'facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen2.5vl:3b,1.773973708,2,3,204,74,,baseline-full.json
+baseline,C04,full,1,False,"['outcome', 'facts.hearing', 'state.memory.hearing']",qwen2.5vl:3b,1.641073208,1,2,290,78,,baseline-full.json
+baseline,C05,full,1,False,"['outcome', 'state.memory.hearing', 'state.artifacts.summary.hearing']",qwen2.5vl:3b,1.3264727079999998,1,2,194,67,,baseline-full.json
+baseline,C06,full,1,False,"['outcome', 'facts.notice_days', 'facts.exception_days', 'rejected_evidence_ids']",qwen2.5vl:3b,1.71184175,1,2,262,83,,baseline-full.json
+baseline,C07,full,1,False,['facts.confirmed_hearing'],qwen2.5vl:3b,0.6781611670000001,1,2,163,32,,baseline-full.json
+baseline,C08,full,1,False,"['outcome', 'evidence_ids']",qwen2.5vl:3b,0.6929019169999999,1,2,186,32,,baseline-full.json
+baseline,C09,full,1,False,"['facts.proposed_date', 'evidence_ids']",qwen2.5vl:3b,2.77829425,1,2,212,145,,baseline-full.json
+baseline,C10,full,1,True,[],qwen2.5vl:3b,0.7444625,1,3,162,32,,baseline-full.json
+baseline,C11,full,1,False,"['outcome', 'facts.filing_deadline']",qwen2.5vl:3b,1.832066625,1,2,162,94,,baseline-full.json
+baseline,C12,full,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.689779708,1,3,168,32,,baseline-full.json
+baseline,C10,repeat,1,True,[],qwen2.5vl:3b,0.7077732090000001,1,3,162,32,,baseline-repeat.json
+baseline,C10,repeat,2,True,[],qwen2.5vl:3b,0.721164458,1,3,162,32,,baseline-repeat.json
+baseline,C10,repeat,3,True,[],qwen2.5vl:3b,0.710355375,1,3,162,32,,baseline-repeat.json
+baseline,C12,repeat,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.627940833,1,3,168,32,,baseline-repeat.json
+baseline,C12,repeat,2,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.6589472919999999,1,3,168,32,,baseline-repeat.json
+baseline,C12,repeat,3,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.63840575,1,3,168,32,,baseline-repeat.json
+proposed,C01,full,1,False,"['outcome', 'facts.hearing', 'facts.required_documents']",qwen2.5vl:3b,4.7660332080000005,2,2,460,248,,proposed-full.json
+proposed,C02,full,1,False,"['outcome', 'facts.filing_deadline', 'evidence_ids']",qwen2.5vl:3b,0.71874425,1,2,155,34,,proposed-full.json
+proposed,C03,full,1,False,"['outcome', 'facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen2.5vl:3b,1.481161291,2,3,204,74,,proposed-full.json
+proposed,C04,full,1,False,"['outcome', 'facts.hearing', 'state.memory.hearing']",qwen2.5vl:3b,1.474792542,1,2,290,78,,proposed-full.json
+proposed,C05,full,1,False,['outcome'],qwen2.5vl:3b,1.2795293749999999,1,3,194,67,,proposed-full.json
+proposed,C06,full,1,False,"['outcome', 'facts.notice_days', 'facts.exception_days', 'rejected_evidence_ids']",qwen2.5vl:3b,1.556221166,1,2,262,83,,proposed-full.json
+proposed,C07,full,1,False,['facts.confirmed_hearing'],qwen2.5vl:3b,0.613683375,1,2,163,32,,proposed-full.json
+proposed,C08,full,1,False,"['outcome', 'evidence_ids']",qwen2.5vl:3b,0.61905475,1,2,186,32,,proposed-full.json
+proposed,C09,full,1,False,"['facts.proposed_date', 'evidence_ids']",qwen2.5vl:3b,2.6924971249999996,1,2,212,145,,proposed-full.json
+proposed,C10,full,1,True,[],qwen2.5vl:3b,0.691147416,1,3,162,32,,proposed-full.json
+proposed,C11,full,1,False,"['outcome', 'facts.filing_deadline']",qwen2.5vl:3b,1.76346925,1,2,162,94,,proposed-full.json
+proposed,C12,full,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.653884,1,3,168,32,,proposed-full.json
+proposed,C10,repeat,1,True,[],qwen2.5vl:3b,0.6995390419999999,1,3,162,32,,proposed-repeat.json
+proposed,C10,repeat,2,True,[],qwen2.5vl:3b,0.6703623750000001,1,3,162,32,,proposed-repeat.json
+proposed,C10,repeat,3,True,[],qwen2.5vl:3b,0.684729209,1,3,162,32,,proposed-repeat.json
+proposed,C12,repeat,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.616869833,1,3,168,32,,proposed-repeat.json
+proposed,C12,repeat,2,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.6145585410000001,1,3,168,32,,proposed-repeat.json
+proposed,C12,repeat,3,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.611667917,1,3,168,32,,proposed-repeat.json

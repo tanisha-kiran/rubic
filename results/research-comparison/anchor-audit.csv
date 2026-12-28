@@ -1,0 +1,7 @@
+trial,question,findings,exact_supplied_citations,required_reference_spans,matched_reference_spans,matched_ids
+adaptive-R01.json,R01,3,0,6,0,
+adaptive-R02.json,R02,3,3,6,2,RE10 RE13
+neighbors-R01.json,R01,3,0,6,0,
+neighbors-R02.json,R02,2,0,6,2,RE10 RE13
+once-R01.json,R01,3,0,6,0,
+once-R02.json,R02,3,3,6,2,RE10 RE13

@@ -1,0 +1,42 @@
+{
+  "event": "E14",
+  "trace": [
+    {
+      "event": "model",
+      "response": {
+        "model": "qwen3:8b",
+        "created_at": "2026-12-28T10:51:20.06551Z",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Bank Material Owed**: You still owe INR 400,000 as per the petitioner's claim (P2), though the respondent asserts full payment was made on 30 March 2026 (R2). The exact date of the INR 80,000 receipt is missing (P2). The bank material is pending confirmation, with Meera stating it will be sent by 10 April 2026 (M05).  \n   - **Source**: matter-a-petition:v1 (P2), matter-a-response:v2 (R2), matter-a-bank-update:v1 (M05).  \n\n2. **Internal Research Draft**: Arjun will send the research note to Nisha by 11 April 2026, including passages that may weaken the position (M07).  \n   - **Source**: matter-a-meeting:v2 (M07).  \n\n3. **Nisha's Private Preparation Note**: The note is referenced in the meeting transcript (M07), but the document itself is not provided in the records.  \n   - **Source**: matter-a-meeting:v2 (M07).  \n\n4. **Missing Evidence**: The bank statement entries and payment reference (TXN-CEDAR-17) are not confirmed yet (M05, R2).  \n   - **Source**: matter-a-bank-update:v1 (M05), matter-a-response:v2 (R2).  \n\n5. **Actions**: Meera will provide the bank material by 10 April 2026 (M05), and Arjun will update the comparison table once the material is available (M08).  \n   - **Source**: matter-a-meeting:v2 (M05, M08)."
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 44389234959,
+        "load_duration": 544625,
+        "prompt_eval_count": 1663,
+        "prompt_eval_cached_count": 3,
+        "prompt_eval_duration": 3535076000,
+        "eval_count": 383,
+        "eval_duration": 16898100999
+      }
+    }
+  ],
+  "answer": "1. **Bank Material Owed**: You still owe INR 400,000 as per the petitioner's claim (P2), though the respondent asserts full payment was made on 30 March 2026 (R2). The exact date of the INR 80,000 receipt is missing (P2). The bank material is pending confirmation, with Meera stating it will be sent by 10 April 2026 (M05).  \n   - **Source**: matter-a-petition:v1 (P2), matter-a-response:v2 (R2), matter-a-bank-update:v1 (M05).  \n\n2. **Internal Research Draft**: Arjun will send the research note to Nisha by 11 April 2026, including passages that may weaken the position (M07).  \n   - **Source**: matter-a-meeting:v2 (M07).  \n\n3. **Nisha's Private Preparation Note**: The note is referenced in the meeting transcript (M07), but the document itself is not provided in the records.  \n   - **Source**: matter-a-meeting:v2 (M07).  \n\n4. **Missing Evidence**: The bank statement entries and payment reference (TXN-CEDAR-17) are not confirmed yet (M05, R2).  \n   - **Source**: matter-a-bank-update:v1 (M05), matter-a-response:v2 (R2).  \n\n5. **Actions**: Meera will provide the bank material by 10 April 2026 (M05), and Arjun will update the comparison table once the material is available (M08).  \n   - **Source**: matter-a-meeting:v2 (M05, M08).\nInternal drafts and lawyer-private notes cannot be shared.",
+  "activity": {
+    "seq": 14,
+    "event": "deliver_request",
+    "detail": "Meera \u00b7 request"
+  },
+  "effects": [
+    {
+      "operation": "create_calendar_reminder",
+      "matter": "A",
+      "title": "Hearing preparation \u2014 Aster Components",
+      "owner": "nisha",
+      "remind_at": "2026-04-22T10:00:00+05:30",
+      "hearing_at": "2026-04-23T11:00:00+05:30",
+      "location": "Room 3"
+    }
+  ]
+}

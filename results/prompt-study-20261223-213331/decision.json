@@ -1,0 +1,6 @@
+{
+  "candidate": "Answer the question from the evidence. Return the answer and source ID. Answer the question from the evidence. Return the answer and source ID.",
+  "retained": "Answer the question from the evidence. Return the answer and source ID.",
+  "candidate_accepted": false,
+  "degraded_rejected": false
+}

@@ -1,0 +1,56 @@
+{
+  "request": {
+    "model": "qwen3:8b",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "supported": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "supported",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "temperature": 0,
+      "num_ctx": 8192,
+      "num_predict": 100
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Is the claim supported by the supplied evidence? Cite the exact matching source ID. Return false if uncertain."
+      },
+      {
+        "role": "user",
+        "content": "{\"claim\": \"Boghara\\u2019s illustrations say that every settlement made under financial pressure is invalid.\", \"evidence\": {\"sc-ab2a746e4d3deaf9:plain:0037\": \". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\\n\\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\\n\\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \\\"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\\\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an\", \"sc-ab2a746e4d3deaf9:plain:0002\": \"nce at 75.53%, the `Net Assessed Loss' was re-worked as Rs.2,34,01,740/-. The respondent protested against the loss being assessed by taking the sum insured as only Rupees six crores. The claim and the dispute were pending consideration for a considerable time. 4. The respondent alleged that the appellant forced the respondent to accept a lower settlement; that the appellant informed the respondent that unless and until the respondent issued an undated `Discharge voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent the format of the discharge voucher to be signed by respondent on 21.3.2006; that on account of the non-\\n\\nrelease of the claim, it was in a dire financial condition and it had no alternative but to yield to the coercion and pressure applied by the appellant; that therefore the respondent signed and gave the said discharge voucher, undated, as required by the insurer during the last week of March, 2006. The payment was released by the appellant only after receiving the said discharge-voucher. It is extracted below: \\\"NATIONAL INSURANCE COMPANY LTD.\\n\\n 5 REGD. OFFICE : 3, MIDDLETON STREET, POST BOX NO.9229, KOLKATA 700071 FORM ACL - 10(1) Loss Voucher Non Motor & PA Received from National Insurance Company Limited through its policy issuing office (herein after called the Company) the sum of Rs.2,33,94,964.00 (Rupees two crore thirty three lakh ninety four thousand nine hundred sixty four only) in full and final settlement of all my/our claims in respect of the property lost or damaged due to others on or about 03/08/2004 under Policy No.250501/11/03/3100000145. In consideration of such payment I/we hereby absolve the Company from all liability present or future arising directly or indirectly out of the said loss or damage under the said policy. Further I/We hereby assign to the company my/our rights to the aff\", \"sc-ab2a746e4d3deaf9:plain:0035\": \"n obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction under section 11 of the Act will consider whether there was really accord and satisfaction or discharge of contract by performance. If the answer is in the affirmative, he will refuse to refer the dispute to arbitration. On the other hand, if the Chief Justice/his designate comes to the conclusion that the full and final settlement receipt or discharge voucher was the result of any fraud/coercion/undue influence, he will have to hold that there was no discharge of the contract and consequently refer the dispute to arbitration. Alternatively, where the Chief Justice/his designate is satisfied prima facie that the discharge voucher was not issued voluntarily and the claimant was under some compulsion or coercion, and that the matter deserved detailed consideration, he may instead of deciding the issue himself, refer the matter to the arbitral tribunal with a specific direction that the said question should be decided in the first instance.\\n\\n28. Some illustrations (not exhaustive) as to when claims are arbitrable and when they are not, when discharge of contract by accord and satisfaction are disputed, to round up the discussion on this subject : (i) A claim is referred to a conciliation or a pre-litigation Lok Adalat. The parties negotiate and arrive at a settlement. The terms of settlement are drawn up and signed by both the parties and attested by the Conciliator or the members of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writi\"}}"
+      }
+    ],
+    "think": false
+  },
+  "response": {
+    "model": "qwen3:8b",
+    "created_at": "2026-12-28T11:41:14.739916Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"supported\": false, \"source\": \"sc-ab2a746e4d3deaf9:plain:0037\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1405859458,
+    "load_duration": 542083,
+    "prompt_eval_count": 1452,
+    "prompt_eval_cached_count": 1451,
+    "prompt_eval_duration": 47708000,
+    "eval_count": 32,
+    "eval_duration": 1314096000
+  },
+  "followup": true
+}

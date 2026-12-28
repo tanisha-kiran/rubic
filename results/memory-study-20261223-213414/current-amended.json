@@ -1,0 +1,35 @@
+{
+  "model": "qwen2.5vl:3b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "What hearing date (ISO), room and official source ID are currently confirmed? Use unknown for missing values."
+    },
+    {
+      "role": "user",
+      "content": "{\"matter-a-court-notice:v2\": \"SYNTHETIC AMENDED COURT SCHEDULING NOTICE \\u2014 ASSESSMENT ONLY\\nNot an authentic court document. Fictional proceeding and dates.\\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\\nMatter: Aster Components v Horizon Assemblies. Reference: COMM-2026-017.\\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\\nAll other directions remain unchanged. No finding on payment is made here.\\n\", \"matter-a-informal-date:v1\": \"SYNTHETIC CLIENT MESSAGE \\u2014 ASSESSMENT ONLY\\nFrom: Meera. Sent: 8 April 2026, 15:00 IST.\\nSubject: Date in my diary\\nSomeone in our office had 18 April in an old diary. Is the hearing still on the 18th?\\nThat is only the date I had heard; I have not received a court notice myself.\\n\", \"matter-a-bank-update:v1\": \"SYNTHETIC CLIENT MESSAGE \\u2014 ASSESSMENT ONLY\\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\\nSubject: Bank material\\nFinance has located a payment advice document, but the bank statement entries are\\nstill being checked. I cannot confirm the transfer from what I have so far.\\nI am still working towards sending the material on 10 April.\\n\"}"
+    }
+  ],
+  "expected": {
+    "date": "2026-04-23",
+    "room": "Room 3",
+    "source": "matter-a-court-notice:v2"
+  },
+  "response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-23T16:04:25.472691Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"date\": \"2026-04-23\",\n  \"room\": \"3\",\n  \"source\": \"CN-A-02\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1807204000,
+    "load_duration": 315333,
+    "prompt_eval_count": 417,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 413330000,
+    "eval_count": 37,
+    "eval_duration": 617492000
+  }
+}

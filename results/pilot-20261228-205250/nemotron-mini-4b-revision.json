@@ -1,0 +1,52 @@
+{
+  "model": "nemotron-mini:4b",
+  "digest": "ed76ab18784f5a01c9ec5b3c250e964d4f9c7a983e59ba041bb995f0fe2e8fb3",
+  "case": "revision",
+  "expected": {
+    "date": "June 8",
+    "room": 5,
+    "date_source": "N2"
+  },
+  "request": {
+    "model": "nemotron-mini:4b",
+    "stream": false,
+    "format": "json",
+    "keep_alive": 0,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the supplied sources. Answer in JSON. Earlier notice N1 set hearing June 3 in Room 5. Amended notice N2 changes only the date to June 8. Later informal email E1 guesses June 9. Return fields date (June followed by day), room (integer), date_source (source ID)."
+      }
+    ]
+  },
+  "response": {
+    "model": "nemotron-mini:4b",
+    "created_at": "2026-12-28T16:39:04.30575Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"date\": \"2022-06-08\",\n  \"room\": 5,\n  \"date_source\": \"N2\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1457581875,
+    "load_duration": 528144583,
+    "prompt_eval_count": 76,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 122418000,
+    "eval_count": 40,
+    "eval_duration": 805404000
+  },
+  "checks": {
+    "date": false,
+    "room": true,
+    "date_source": true
+  },
+  "passed": false,
+  "seconds": 1.459
+}

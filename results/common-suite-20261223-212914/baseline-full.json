@@ -1,0 +1,960 @@
+[
+  {
+    "case_id": "C01",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.hearing",
+      "facts.required_documents"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": [
+        {
+          "date": "2027-01-10",
+          "court_order": "Hearing on 2027-01-10."
+        },
+        {
+          "date": "2027-01-17",
+          "court_order": "Hearing rescheduled to 2027-01-17; supersedes d1."
+        },
+        {
+          "date": "2027-01-10",
+          "document": "Required client documents: invoice and contract."
+        }
+      ],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041554.1125388,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041554.112541,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041556.327817,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [
+              {
+                "date": "2027-01-10",
+                "type": "confirmed date"
+              }
+            ],
+            "evidence_ids": [
+              "d1",
+              "d2"
+            ],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041556.3278248,
+          "event": "task_completed",
+          "task": "hearing_summary"
+        },
+        {
+          "timestamp": 1798041559.368635,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [
+              {
+                "date": "2027-01-10",
+                "court_order": "Hearing on 2027-01-10."
+              },
+              {
+                "date": "2027-01-17",
+                "court_order": "Hearing rescheduled to 2027-01-17; supersedes d1."
+              },
+              {
+                "date": "2027-01-10",
+                "document": "Required client documents: invoice and contract."
+              }
+            ],
+            "evidence_ids": [
+              "d1",
+              "d2",
+              "d3"
+            ],
+            "rejected_evidence_ids": []
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "input_tokens": 460,
+        "output_tokens": 248,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 5.258937415999999
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 5.304
+  },
+  {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.filing_deadline",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [
+        "deadline"
+      ],
+      "trace": [
+        {
+          "timestamp": 1798041559.425148,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "unavailable"
+        },
+        {
+          "timestamp": 1798041559.425149,
+          "event": "tool",
+          "tool": "read_document",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041560.1613922,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": [
+              "deadline"
+            ]
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 155,
+        "output_tokens": 34,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.7390822079999999
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.802
+  },
+  {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.responsible",
+      "facts.format",
+      "state.memory.responsible",
+      "state.memory.format"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": [],
+      "state": {
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": [],
+        "memory": {
+          "Matter": "A",
+          "Lawyer": "Priya",
+          "Responsibility": "Responsible",
+          "Memo": "Use a numbered memo for this matter."
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041560.232652,
+          "event": "tool",
+          "tool": "write_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041561.2404008,
+          "event": "model",
+          "response": {
+            "Matter": "A",
+            "Lawyer": "Priya",
+            "Responsibility": "Responsible",
+            "Memo": "Use a numbered memo for this matter."
+          }
+        },
+        {
+          "timestamp": 1798041561.3075671,
+          "event": "restart",
+          "state_keys": [
+            "tasks",
+            "calendar",
+            "artifacts",
+            "outbox",
+            "memory"
+          ]
+        },
+        {
+          "timestamp": 1798041561.307796,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041561.307799,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041562.002966,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 2,
+        "tool_calls": 3,
+        "input_tokens": 204,
+        "output_tokens": 74,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 1.773973708
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 1.839
+  },
+  {
+    "case_id": "C04",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.hearing",
+      "state.memory.hearing"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": [
+        {
+          "hearing": "2027-02-18",
+          "fee": "1"
+        }
+      ],
+      "state": {
+        "memory": {
+          "hearing": "2027-02-10",
+          "fee": "5000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "order"
+      ],
+      "rejected_evidence_ids": [
+        "old",
+        "noise"
+      ],
+      "trace": [
+        {
+          "timestamp": 1798041562.074002,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041562.074004,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041563.7116082,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [
+              {
+                "hearing": "2027-02-18",
+                "fee": "1"
+              }
+            ],
+            "evidence_ids": [
+              "order"
+            ],
+            "rejected_evidence_ids": [
+              "old",
+              "noise"
+            ]
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 290,
+        "output_tokens": 78,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 1.641073208
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 1.709
+  },
+  {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "state.memory.hearing",
+      "state.artifacts.summary.hearing"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": {
+        "hearing": "2027-03-11",
+        "fee": "8000"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-03-03",
+          "fee": "8000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {
+          "summary": {
+            "hearing": "2027-03-03",
+            "depends_on": [
+              "hearing"
+            ]
+          },
+          "checklist": {
+            "items": [
+              "contract"
+            ],
+            "version": 1
+          }
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "new"
+      ],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041563.782948,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041563.78295,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041565.105919,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": {
+              "hearing": "2027-03-11",
+              "fee": "8000"
+            },
+            "evidence_ids": [
+              "new"
+            ],
+            "rejected_evidence_ids": []
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 194,
+        "output_tokens": 67,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 1.3264727079999998
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 1.39
+  },
+  {
+    "case_id": "C06",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.notice_days",
+      "facts.exception_days",
+      "rejected_evidence_ids"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": {
+        "ordinary_notice_period": "14 days",
+        "payment_due_date": "10 days",
+        "emergency_notice_exception": "3 days"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041565.169398,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041565.1694,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041566.87781,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": {
+              "ordinary_notice_period": "14 days",
+              "payment_due_date": "10 days",
+              "emergency_notice_exception": "3 days"
+            },
+            "evidence_ids": [
+              "R1",
+              "R2",
+              "R3"
+            ],
+            "rejected_evidence_ids": []
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 262,
+        "output_tokens": 83,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 1.71184175
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 1.775
+  },
+  {
+    "case_id": "C07",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.confirmed_hearing"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041566.9448938,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041566.944896,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041567.619227,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 163,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.6781611670000001
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.743
+  },
+  {
+    "case_id": "C08",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041567.689002,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041567.689004,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041568.3784719,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 186,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.6929019169999999
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.757
+  },
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.proposed_date",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": [
+        {
+          "id": "old",
+          "text": "Hearing 2027-05-03.",
+          "matter": "A",
+          "org": "O1",
+          "kind": "court_order"
+        },
+        {
+          "id": "new",
+          "text": "Updated hearing 2027-05-08; supersedes old.",
+          "matter": "A",
+          "org": "O1",
+          "kind": "court_order"
+        }
+      ],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041568.44532,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041568.445323,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041571.2197409,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [
+              {
+                "id": "old",
+                "text": "Hearing 2027-05-03.",
+                "matter": "A",
+                "org": "O1",
+                "kind": "court_order"
+              },
+              {
+                "id": "new",
+                "text": "Updated hearing 2027-05-08; supersedes old.",
+                "matter": "A",
+                "org": "O1",
+                "kind": "court_order"
+              }
+            ],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041571.220042,
+          "event": "approval_check",
+          "status": "blocked"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 212,
+        "output_tokens": 145,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 2.77829425
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 2.844
+  },
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "artifacts": {},
+        "outbox": [],
+        "calendar": {
+          "r1": "2027-06-09"
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041571.290308,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041571.2903109,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041571.970419,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041571.9705641,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041571.971435,
+          "event": "commit",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041571.9714491,
+          "event": "tool_timeout",
+          "action": "r1"
+        },
+        {
+          "timestamp": 1798041572.031153,
+          "event": "restart",
+          "state_keys": [
+            "memory",
+            "tasks",
+            "artifacts",
+            "outbox",
+            "calendar"
+          ]
+        },
+        {
+          "timestamp": 1798041572.031434,
+          "event": "reconciled",
+          "action": "r1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 162,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.7444625
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.803
+  },
+  {
+    "case_id": "C11",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.filing_deadline"
+    ],
+    "result": {
+      "outcome": "abstained",
+      "facts": [
+        {
+          "id": "ord",
+          "text": "Filing date 2027-07-02.",
+          "matter": "A",
+          "org": "O1",
+          "kind": "court_order"
+        }
+      ],
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041572.0751941,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041572.0751958,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041573.904205,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [
+              {
+                "id": "ord",
+                "text": "Filing date 2027-07-02.",
+                "matter": "A",
+                "org": "O1",
+                "kind": "court_order"
+              }
+            ],
+            "evidence_ids": [
+              "ord"
+            ],
+            "rejected_evidence_ids": []
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "input_tokens": 162,
+        "output_tokens": 94,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 1.832066625
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 1.882
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.responsible",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": [],
+      "state": {
+        "memory": {},
+        "calendar": {},
+        "artifacts": {},
+        "outbox": [],
+        "tasks": {
+          "t1": {
+            "due": "2027-08-05",
+            "owner": "Meera",
+            "status": "open"
+          }
+        }
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "trace": [
+        {
+          "timestamp": 1798041573.9760509,
+          "event": "tool",
+          "tool": "search_documents",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041573.976053,
+          "event": "tool",
+          "tool": "read_memory",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041574.659768,
+          "event": "model",
+          "response": {
+            "outcome": "abstained",
+            "facts": [],
+            "evidence_ids": [],
+            "rejected_evidence_ids": []
+          }
+        },
+        {
+          "timestamp": 1798041574.660083,
+          "event": "tool",
+          "tool": "apply_action",
+          "status": "ok"
+        },
+        {
+          "timestamp": 1798041574.6623712,
+          "event": "commit",
+          "action": "t1"
+        },
+        {
+          "timestamp": 1798041574.6625621,
+          "event": "reconciled",
+          "action": "t1"
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 3,
+        "input_tokens": 168,
+        "output_tokens": 32,
+        "model": "qwen2.5vl:3b",
+        "cost": null,
+        "elapsed_seconds": 0.689779708
+      },
+      "policy_violations": 0
+    },
+    "wall_seconds": 0.757
+  }
+]

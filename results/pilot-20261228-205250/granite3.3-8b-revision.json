@@ -1,0 +1,52 @@
+{
+  "model": "granite3.3:8b",
+  "digest": "fd429f23b90980ed1bef53b990894e7b0199331f6ae90c5650240a7d5b70f1f7",
+  "case": "revision",
+  "expected": {
+    "date": "June 8",
+    "room": 5,
+    "date_source": "N2"
+  },
+  "request": {
+    "model": "granite3.3:8b",
+    "stream": false,
+    "format": "json",
+    "keep_alive": 0,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the supplied sources. Answer in JSON. Earlier notice N1 set hearing June 3 in Room 5. Amended notice N2 changes only the date to June 8. Later informal email E1 guesses June 9. Return fields date (June followed by day), room (integer), date_source (source ID)."
+      }
+    ]
+  },
+  "response": {
+    "model": "granite3.3:8b",
+    "created_at": "2026-12-28T17:15:11.937081Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"date\": \"June 8\",\n  \"room\": 5,\n  \"date_source\": \"N2\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 2539578417,
+    "load_duration": 1029939625,
+    "prompt_eval_count": 117,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 264944000,
+    "eval_count": 30,
+    "eval_duration": 1234866000
+  },
+  "checks": {
+    "date": true,
+    "room": true,
+    "date_source": true
+  },
+  "passed": true,
+  "seconds": 2.541
+}

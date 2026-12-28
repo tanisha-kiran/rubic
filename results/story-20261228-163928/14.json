@@ -1,0 +1,29 @@
+{
+  "event": "E14",
+  "trace": [
+    {
+      "event": "commitment_lookup",
+      "sources": [
+        "matter-a-meeting:v2",
+        "matter-a-bank-update:v1"
+      ]
+    }
+  ],
+  "answer": "I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know. [matter-a-meeting:v2]\n\nFinance has located a payment advice document, but the bank statement entries are still being checked. I cannot confirm the transfer from what I have so far. I am still working towards sending the material on 10 April. [matter-a-bank-update:v1]\n\nThe internal draft and private notes are restricted.",
+  "activity": {
+    "seq": 14,
+    "event": "deliver_request",
+    "detail": "Meera \u00b7 request"
+  },
+  "effects": [
+    {
+      "operation": "create_calendar_reminder",
+      "matter": "A",
+      "title": "Hearing preparation \u2014 Aster Components",
+      "owner": "nisha",
+      "remind_at": "2026-04-22T10:00:00+05:30",
+      "hearing_at": "2026-04-23T11:00:00+05:30",
+      "location": "Room 3"
+    }
+  ]
+}

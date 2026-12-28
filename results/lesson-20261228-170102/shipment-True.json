@@ -1,0 +1,33 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Return a short answer and cite the source. Copy the complete source key exactly, including version and punctuation. Check membership before answering."
+    },
+    {
+      "role": "user",
+      "content": "{\"question\": \"How many boxes arrived? Answer in digits.\", \"records\": {\"dispatch:2026.07\": \"Invoice reference is P19.\", \"receipt:2026.08\": \"Three boxes arrived.\"}}"
+    }
+  ],
+  "result": {
+    "model": "qwen3:8b",
+    "created_at": "2026-12-28T11:31:09.374581Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"answer\": \"3\", \"source\": \"receipt:2026.08\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1014741625,
+    "load_duration": 614292,
+    "prompt_eval_count": 99,
+    "prompt_eval_cached_count": 38,
+    "prompt_eval_duration": 202405000,
+    "eval_count": 21,
+    "eval_duration": 805502000
+  },
+  "expected": [
+    "3",
+    "receipt:2026.08"
+  ]
+}

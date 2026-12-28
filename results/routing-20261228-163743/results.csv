@@ -1,0 +1,9 @@
+case,method,budget,selected,needed,matched,amount_present,citations_resolved,citations_total,calls,input_tokens,output_tokens,elapsed,error
+petition,single,4,2,1,1,True,1,1,2,1958,76,7.4877635410000005,
+petition,sequential,4,2,1,1,True,2,2,3,4022,330,15.930778125000002,
+petition,parallel,4,2,1,1,True,2,2,3,4022,330,14.372647542000003,
+petition,sequential,2,2,1,1,True,1,1,2,1958,76,3.4713084999999992,
+dispute,single,4,2,2,2,True,4,4,2,1962,289,16.252884125,
+dispute,sequential,4,2,2,2,True,3,3,3,3985,374,18.124941542000002,
+dispute,parallel,4,2,2,2,True,3,3,3,3985,374,16.182236500000002,
+dispute,sequential,2,2,2,2,True,4,4,2,1962,289,12.651261458999997,

@@ -1,0 +1,91 @@
+{
+  "model": "qwen2.5vl:3b",
+  "strategy": "once",
+  "question": "R02",
+  "profile": "plain",
+  "trace": [
+    {
+      "event": "model",
+      "output": {
+        "search_query": "financial difficulty, full-and-final settlement, disputed no-dues certificate, discharge vouchers, coercion, financial pressure, National Insurance Co. Ltd v Boghara Polyfab, Supreme Court, 18 September 2008, R.L. Kalathia and Co v State of Gujarat, Supreme Court, 14 January 2011",
+        "vector_query": "",
+        "resource": "citations"
+      },
+      "input_tokens": 257,
+      "output_tokens": 91
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0000",
+        "sc-efbf193a24e75f12:plain:0000",
+        "sc-ab2a746e4d3deaf9:plain:0002"
+      ]
+    },
+    {
+      "event": "resource",
+      "id": "sc-ab2a746e4d3deaf9:citations"
+    },
+    {
+      "event": "model",
+      "output": {
+        "findings": [
+          {
+            "claim": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+            "source_id": "matter-a-petition:v1"
+          },
+          {
+            "claim": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+            "source_id": "matter-a-response:v2"
+          },
+          {
+            "claim": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+            "source_id": "matter-a-meeting:v2"
+          }
+        ],
+        "uncertainty": "The draft does not explicitly state that financial difficulty invalidates every full-and-final settlement. The draft only argues that it is necessary to establish this rule before using the judgments for this matter."
+      },
+      "input_tokens": 3508,
+      "output_tokens": 165
+    },
+    {
+      "event": "model",
+      "output": {
+        "concern": "The draft does not explicitly state that financial difficulty invalidates every full-and-final settlement. The draft only argues that it is necessary to establish this rule before using the judgments for this matter.",
+        "followup_query": "What is the necessity of establishing this rule before using the judgments for this matter?"
+      },
+      "input_tokens": 3597,
+      "output_tokens": 69
+    },
+    {
+      "event": "finish",
+      "answer": {
+        "findings": [
+          {
+            "claim": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+            "source_id": "matter-a-petition:v1"
+          },
+          {
+            "claim": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+            "source_id": "matter-a-response:v2"
+          },
+          {
+            "claim": "A draft argues that financial difficulty necessarily invalidates every full-and-final settlement.",
+            "source_id": "matter-a-meeting:v2"
+          }
+        ],
+        "uncertainty": "The draft does not explicitly state that financial difficulty invalidates every full-and-final settlement. The draft only argues that it is necessary to establish this rule before using the judgments for this matter."
+      },
+      "source_ids": [
+        "matter-a-petition:v1",
+        "matter-a-response:v2",
+        "matter-a-meeting:v2",
+        "sc-ab2a746e4d3deaf9:plain:0000",
+        "sc-efbf193a24e75f12:plain:0000",
+        "sc-ab2a746e4d3deaf9:plain:0002",
+        "sc-ab2a746e4d3deaf9:citations"
+      ],
+      "stop": "bounded verification complete"
+    }
+  ]
+}

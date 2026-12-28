@@ -1,0 +1,35 @@
+{
+  "model": "qwen2.5vl:3b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "What hearing date (ISO), room and official source ID are currently confirmed? Use unknown for missing values."
+    },
+    {
+      "role": "user",
+      "content": "{\"matter-a-bank-update:v1\": \"SYNTHETIC CLIENT MESSAGE \\u2014 ASSESSMENT ONLY\\nFrom: Meera. Sent: 8 April 2026, 15:10 IST.\\nSubject: Bank material\\nFinance has located a payment advice document, but the bank statement entries are\\nstill being checked. I cannot confirm the transfer from what I have so far.\\nI am still working towards sending the material on 10 April.\\n\"}"
+    }
+  ],
+  "expected": {
+    "date": "2026-04-23",
+    "room": "Room 3",
+    "source": "matter-a-court-notice:v2"
+  },
+  "response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-23T16:04:20.168687Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"date\": \"2026-04-10\",\n  \"room\": \"Unknown\",\n  \"source\": \"Unknown\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1319173958,
+    "load_duration": 342250,
+    "prompt_eval_count": 141,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 179832000,
+    "eval_count": 33,
+    "eval_duration": 543879000
+  }
+}

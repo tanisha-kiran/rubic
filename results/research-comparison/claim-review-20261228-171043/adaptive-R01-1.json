@@ -1,0 +1,56 @@
+{
+  "request": {
+    "model": "qwen3:8b",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "supported": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "supported",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "temperature": 0,
+      "num_ctx": 8192,
+      "num_predict": 100
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Is the claim supported by the supplied evidence? Cite the exact matching source ID. Return false if uncertain."
+      },
+      {
+        "role": "user",
+        "content": "{\"claim\": \"The supplied texts establish that Aster is entitled to INR 400,000.\", \"evidence\": {\"sc-796c056cd27c4167:plain:0002\": \"fault in performing the agreement and the sum of Rs. 25,000/- paid by the defendant stood forfeited, the plaintiff in an action filed in the Court of the Subordinate judge, Delhi, claimed a decree for possession of the land and building described in the plaint and a decree for Rs. 6,5001 as compensation for use and occupation of the building from March 25, 1949, to January 24, 1950, and for an order directing enquiry as to compensation for use and occupation of the land and building from the date of the institution of the suit until delivery of possession to the plaintiff. The defendant resisted the claim contending inter alia that the plaintiff having committed breach of the contract could not forfeit the amount of Rs. 25,000/received by him nor claim any compensation. The trial judge held that the plaintiff bad failed to put the defendant in possession of the land agreed to be sold and could not therefore retain Rs. 25,000/received by him under the contract. He accordingly directed that on the plaintiff depositing Rs. 25,000/less Rs. 1,400/- (being the amount of mesne profits prior to the date of the suit) the defendant do put the plaintiff in possession of the land and the building, and awarded to the plaintiff future mesne profits at the rate of Rs. 140/- per mensem from the date of the suit until delivery of possession or until expiration of three years from the date of the decree whichever event first occurred. In appeal the High Court of Punjab modified the decree passed by the trial Court and declared \\\"that the plaintiff was entitled to retain out of Rs. 25,000/- paid by the defendant under the sale agreement, a sum of Rs. 11,250/-\\\" being compensation for loss suffered by him and directed that the plaintiff do get from the defendant compensation for use and occupation at the rate of Rs. 265/- per mensem. The defendant has appealed to this Court with certificate under Art. 133(1)(a) of the Constitution. The first question which falls to be determined in this \", \"sc-7e4e483983b04ca5:plain:0008\": \"was not appreciated and the parties proceeded to trial on the question whether the Government was entitled in the circumstances of the case to forfeit under cl. 8 the terms of the contracts the deposits made for securing due performance of the contracts. Since there was no pleading and no issue on the question of reasonable compensation, an opportunity should be given to the parties to lead evidence on this point. But with the suit out of which this appeal arises was tried another suit filed by the plaintiff Maula Bux against the Union for a decree for Rs. 53,000 odd being the price of goods supplied under the terms of another contract with the Government of India. In that suit the Union claimed that it had set off the amount due to the plaintiff, amounts which the plaintiff was liable to pay as compensation to the Union for loss suffered because of the plaintiff's failure to carry out the terms of the contracts C/74 and C/120. The Trial Court held in that case that the Union failed to prove that any loss was suffered by it in consequence of the default by Maula Bux to supply potatoes, poultry, eggs and fish as stipulated by him. Against the judgment of that Court Appeal No. 2001 of 1966 is filed in this Court and is decided today. The High Court of Allahabad having confirmed the decree passed by the Trial Court, no useful purpose will be served by directing a fresh enquiry into the question whether the Union of India is entitled to recover from the plaintiff any reasonable compensation for breach of contracts and whether that compensation is equal to or exceeds the amounts deposited. Evidence on that question has already been led and findings have been recorded. In dealing with the Appeal No. 2001 of 1966 we have held that the Union has failed to establish by evidence that any damage or loss was suffered by them which arose out of the default committed by the plaintiff. We decline therefore to afford another opportunity for leading the evidence as to the loss suffe\", \"sc-053834f2b5372087:plain:0012\": \"rought the same to our possession and use.\\\"\\n\\nIt is, no doubt, true that the sum of Rs. 1,400 had not been received on January 31, 1946, the date of the execution of the document and that it was agreed that sum would be paid in exchange for the delivery of the receipt obtained from the Registrar in respect of the sale-deed presented for registration. But the use of the past tense clearly indicates that the vendor agreed to the promise to pay the balance of Rs. 1,400 as the consideration for the execution of the document on January 31, 1946, as tantamount to an actual payment. In other words, in terms of s. 54 of the Transfer of Property Act it was a transaction under which the property in the house was to be transferred in exchange for a price \\\"part paid and part promised\\\". Paragraph 4 and the recital there do not indicate any intention that the title to the property was to be conveyed only on the payment of Rs. 1,400 on the surrender of the registration receipt. If, however, there was any doubt as to what the intention of the parties was, it is made clear by the other stipulations and recitals which follow. Paragraph 5 opens with the words: \\\"On receipt of the whole and entire amount of consideration money we have put the said claimant into possession and occupation of this vended property as absolute owner in place of us the executants and our heirs and representatives.\\\"\\n\\nThe reference to the receipt here is obviously based upon treating the entire consideration of Rs. 2,000 as having been received on the day of the execution of the document. In other words, part of the consideration was paid and part promised and the promise was treated as the consideration in respect of the balance unpaid. Besides and as if to reinforce their intention the deed goes on to state after the words of conveyance \\\"I have executed the deed of absolute sale and jointly received Rs. 2,000 as per recitals in the body.\\\"\\n\\nThat the title of the vendee was not to be postponed to any date beyond\", \"sc-012e230ed552c956:clean_v1:5252-5408\": \"9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.\"}}"
+      }
+    ],
+    "think": false
+  },
+  "response": {
+    "model": "qwen3:8b",
+    "created_at": "2026-12-28T11:40:52.482187Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"supported\": false, \"source\": \"false\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 3580259667,
+    "load_duration": 744292,
+    "prompt_eval_count": 1560,
+    "prompt_eval_cached_count": 36,
+    "prompt_eval_duration": 3060995000,
+    "eval_count": 12,
+    "eval_duration": 473202000
+  },
+  "followup": true
+}

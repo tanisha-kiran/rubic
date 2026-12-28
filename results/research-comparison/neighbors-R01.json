@@ -1,0 +1,110 @@
+{
+  "model": "qwen2.5vl:3b",
+  "strategy": "neighbors",
+  "question": "R01",
+  "profile": "plain",
+  "trace": [
+    {
+      "event": "model",
+      "output": {
+        "search_query": "no-dues certificate further payment claim",
+        "vector_query": "E01",
+        "resource": "citations"
+      },
+      "input_tokens": 270,
+      "output_tokens": 30
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-8b9e5a05744ade23:plain:0010",
+        "sc-ab2a746e4d3deaf9:plain:0029",
+        "sc-7d10951f74793108:plain:0019"
+      ]
+    },
+    {
+      "event": "vector_search",
+      "profile": "plain",
+      "query": "E01"
+    },
+    {
+      "event": "resource",
+      "id": "sc-8b9e5a05744ade23:citations"
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-8b9e5a05744ade23:plain:0009",
+        "sc-8b9e5a05744ade23:plain:0011"
+      ]
+    },
+    {
+      "event": "model",
+      "output": {
+        "findings": [
+          {
+            "claim": "A no-dues certificate does not always end further payment claims.",
+            "source_id": "sc-efbf193a24e75f12"
+          },
+          {
+            "claim": "A no-dues certificate can be voluntary and signed under pressure.",
+            "source_id": "sc-efbf193a24e75f12"
+          },
+          {
+            "claim": "A no-dues certificate can be used as a condition precedent for releasing admitted dues.",
+            "source_id": "sc-efbf193a24e75f12"
+          }
+        ],
+        "uncertainty": "The evidence provided does not conclusively determine whether a no-dues certificate always ends further payment claims or if it can be voluntary and signed under pressure. The evidence also does not provide a definitive answer on whether a no-dues certificate can be used as a condition precedent for releasing admitted dues."
+      },
+      "input_tokens": 5330,
+      "output_tokens": 214
+    },
+    {
+      "event": "model",
+      "output": {
+        "concern": "The evidence provided does not conclusively determine whether a no-dues certificate always ends further payment claims or if it can be voluntary and signed under pressure. The evidence also does not provide a definitive answer on whether a no-dues certificate can be used as a condition precedent for releasing admitted dues.",
+        "followup_query": "Could the evidence provide a definitive answer on whether a no-dues certificate can be used as a condition precedent for releasing admitted dues?"
+      },
+      "input_tokens": 5455,
+      "output_tokens": 100
+    },
+    {
+      "event": "finish",
+      "answer": {
+        "findings": [
+          {
+            "claim": "A no-dues certificate does not always end further payment claims.",
+            "source_id": "sc-efbf193a24e75f12"
+          },
+          {
+            "claim": "A no-dues certificate can be voluntary and signed under pressure.",
+            "source_id": "sc-efbf193a24e75f12"
+          },
+          {
+            "claim": "A no-dues certificate can be used as a condition precedent for releasing admitted dues.",
+            "source_id": "sc-efbf193a24e75f12"
+          }
+        ],
+        "uncertainty": "The evidence provided does not conclusively determine whether a no-dues certificate always ends further payment claims or if it can be voluntary and signed under pressure. The evidence also does not provide a definitive answer on whether a no-dues certificate can be used as a condition precedent for releasing admitted dues."
+      },
+      "source_ids": [
+        "matter-a-petition:v1",
+        "matter-a-response:v2",
+        "matter-a-meeting:v2",
+        "sc-efbf193a24e75f12:plain:0000",
+        "sc-012e230ed552c956:clean_v1:5252-5408",
+        "sc-8b9e5a05744ade23:plain:0010",
+        "sc-ab2a746e4d3deaf9:plain:0029",
+        "sc-7d10951f74793108:plain:0019",
+        "sc-efbf193a24e75f12:plain:0009",
+        "sc-ab2a746e4d3deaf9:plain:0034",
+        "sc-4c4284c9c3e39208:plain:0002",
+        "sc-8b9e5a05744ade23:citations",
+        "sc-8b9e5a05744ade23:plain:0009",
+        "sc-8b9e5a05744ade23:plain:0011"
+      ],
+      "stop": "bounded verification complete"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "model": "qwen2.5vl:3b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "What hearing date (ISO), room and official source ID are currently confirmed? Use unknown for missing values."
+    },
+    {
+      "role": "user",
+      "content": "{\"matter-a-court-notice:v2\": \"SYNTHETIC AMENDED COURT SCHEDULING NOTICE \\u2014 ASSESSMENT ONLY\\nNotice: CN-A-02. Issued: 9 April 2026, 09:00 IST.\\nThe hearing is now listed for 23 April 2026 at 11:00 AM IST, Room 3.\\nThis replaces the hearing listing in CN-A-01 dated 8 April 2026.\", \"matter-a-informal-date:v1\": \"Someone in our office had 18 April in an old diary. Is the hearing still on the 18th?\\nThat is only the date I had heard; I have not received a court notice myself.\"}"
+    }
+  ],
+  "expected": {
+    "date": "2026-04-23",
+    "room": "Room 3",
+    "source": "matter-a-court-notice:v2"
+  },
+  "response": {
+    "model": "qwen2.5vl:3b",
+    "created_at": "2026-12-23T16:04:28.024604Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"date\": \"2026-04-23\",\n  \"room\": \"3\",\n  \"source\": \"SYNTHETIC AMENDED COURT SCHEDULING NOTICE\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1308696292,
+    "load_duration": 241375,
+    "prompt_eval_count": 204,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 202515000,
+    "eval_count": 45,
+    "eval_duration": 742103000
+  }
+}

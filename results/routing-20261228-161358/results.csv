@@ -1,0 +1,9 @@
+case,method,budget,selected,needed,matched,amount_present,citations_resolved,citations_total,calls,input_tokens,output_tokens,elapsed,error
+petition,single,4,2,1,1,True,0,1,2,1948,85,9.594428666999999,
+petition,sequential,4,2,1,1,True,2,2,3,4012,326,18.407911958,
+petition,parallel,4,2,1,1,True,2,2,3,4012,326,14.057927458000002,
+petition,sequential,2,2,1,1,True,0,1,2,1948,85,3.851136375000003,
+dispute,single,4,2,2,2,False,0,0,2,1952,373,20.081297166999995,Unterminated string starting at: line 1 column 1178 (char 1177)
+dispute,sequential,4,2,2,2,True,1,2,3,3975,439,104.32112804099998,
+dispute,parallel,4,2,2,2,True,1,2,3,3975,439,122.606542375,
+dispute,sequential,2,2,2,2,False,0,0,2,1952,373,90.23177487499999,Unterminated string starting at: line 1 column 1178 (char 1177)

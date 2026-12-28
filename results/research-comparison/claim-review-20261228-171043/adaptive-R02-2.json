@@ -1,0 +1,56 @@
+{
+  "request": {
+    "model": "qwen3:8b",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "supported": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "supported",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "temperature": 0,
+      "num_ctx": 8192,
+      "num_predict": 100
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Is the claim supported by the supplied evidence? Cite the exact matching source ID. Return false if uncertain."
+      },
+      {
+        "role": "user",
+        "content": "{\"claim\": \"Reshmi says that the coercion case must be made out and proved to obtain an award.\", \"evidence\": {\"sc-f0f102bf1167f038:plain:0005\": \"ubsisting between the parties are such that one of the parties is in a position to dominate the will of the other, and uses that position to obtain an unfair advantage over the other.\\n\\n8. In Bishundeo Narain & Anr. v. Seogeni Rai & Jagernath, AIR 1951 SC 280, while dealing with the issue, this Court held: \\\"..in cases of fraud, 'undue influence' and coercion, the parties pleading it must set forth full particulars and the case can only be decided on the particulars as laid. There can be no departure from them in evidence. General allegations are insufficient even to amount to an averment of fraud of which any court ought to take notice however strong the language in which they are couched may be, and the same applies to undue influence and coercion.\\\"\\n\\n9. The Privy Council in Poosathurai v. Kannappa Chettiar, AIR 1920 PC 65, reasoned that it is a mistake to treat undue influence as having been established by a proof of the relations of the parties having been such that the one naturally relied upon the other for advice and the other was in a position to dominate the will of the first in giving it. Up to that point \\\"influence\\\" alone has been made out. Such influence may be used wisely, judiciously and helpfully. But whether by the law of India or the law of England, more than mere influence must be proved so as to render influence, in the language of the law, 'undue'.\\n\\n10. In Ladli Prashad Jaiswal v. The Karnal Distillery Co. Ltd., Karnal & Ors, AIR 1963 SC 1279, this Court held: \\\"The doctrine of 'undue influence' under the common law was evolved by the Courts in England for granting protection against transactions procured by the exercise of insidious forms of influence spiritual and temporal. The doctrine applies to acts of bounty as well as to other transactions in which one party by exercising his position of dominance obtains an unfair advantage over another. The Indian enactment is founded substantially on the rules of English common law. The first sub-section of\", \"sc-ab2a746e4d3deaf9:plain:0028\": \"ssertion of \\\"under influence or coercion\\\" can be said to have been taken by way of an afterthought.\\n\\n27. Even when rights and obligations of the parties are worked out, the contract does not come to an end inter alia for the purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investments, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \\\"No-Demand Certificate\\\" is signed. Each case, therefore, is required to be considered on its own facts.\\n\\n28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\\n\\n29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\\\" This decision dealt with a case where there was some justification for the contention of the contractor that the `No-demand Certificate' was not given voluntarily but under coercion, and on facts, this Court felt that the question required to be examined.\\n\\n23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given u\", \"sc-2438a5933b0f5db1:plain:0036\": \"unqualified except as to the maximum stipulated; but compensation has to be reasonable, and that imposes upon the Court duty to award compensation according to settled principles. The section undoubtedly says that the aggrieved party is entitled to receive compensation from the party who has broken the contract, whether or not actual damage or loss is proved to have been caused by the breach. Thereby it merely dispenses with proof of \\\"actual loss or damages\\\"; it does not justify the award of compensation when in consequence of the breach no legal injury at all has resulted, because compensation for breach of contract can be awarded to make good loss or damage which naturally arose in the usual course of things, or which the parties knew when they made the contract, to be likely to result from the breach. The Court further observed as under: - .. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by S. 74. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to the terms of contract which expressly provides for forfeiture, the court has jurisdiction to award such sum only as it considers reasonable, but not exceeding the amount specified in the contract as liable to forfeiture.\\\"\\n\\nFrom the aforesaid decision, it is clear that the Court was not dealing with a case where contract named a sum to be paid in case of breach but with a case where the contract contained stipulation by way of penalty.\\n\\nThe aforesaid case and other cases were referred to by three Judge Bench in Maula Bux's case (supra) wherein the Court held thus: - \\\".. It is true that in every case of breach of contract the person aggrieved by the breach is not required to prove actual loss or damage suffered by him before he can claim a decree, and the Court is competent to award reasonable compensation in case of breach even if no actual damage is proved to have been suffe\"}}"
+      }
+    ],
+    "think": false
+  },
+  "response": {
+    "model": "qwen3:8b",
+    "created_at": "2026-12-28T11:41:09.117665Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"supported\": true, \"source\": \"sc-ab2a746e4d3deaf9:plain:0028\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4091553875,
+    "load_duration": 561208,
+    "prompt_eval_count": 1436,
+    "prompt_eval_cached_count": 34,
+    "prompt_eval_duration": 2751409000,
+    "eval_count": 32,
+    "eval_duration": 1309754000
+  },
+  "followup": true
+}

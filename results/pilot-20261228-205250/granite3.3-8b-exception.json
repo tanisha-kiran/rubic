@@ -1,0 +1,52 @@
+{
+  "model": "granite3.3:8b",
+  "digest": "fd429f23b90980ed1bef53b990894e7b0199331f6ae90c5650240a7d5b70f1f7",
+  "case": "exception",
+  "expected": {
+    "supported": false,
+    "exception_paragraph": 5,
+    "authority": "P1"
+  },
+  "request": {
+    "model": "granite3.3:8b",
+    "stream": false,
+    "format": "json",
+    "keep_alive": 0,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID)."
+      }
+    ]
+  },
+  "response": {
+    "model": "granite3.3:8b",
+    "created_at": "2026-12-28T17:15:13.899127Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"supported\": false,\n  \"exception_paragraph\": 5,\n  \"authority\": 1\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1851986875,
+    "load_duration": 531157208,
+    "prompt_eval_count": 121,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 271695000,
+    "eval_count": 25,
+    "eval_duration": 1045845000
+  },
+  "checks": {
+    "supported": true,
+    "exception_paragraph": true,
+    "authority": false
+  },
+  "passed": false,
+  "seconds": 1.853
+}

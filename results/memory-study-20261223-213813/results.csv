@@ -1,0 +1,9 @@
+policy,case,version_recall,fields_correct,fields_total,context_chars,input_tokens,output_tokens,seconds
+recent,initial,0,0,3,320,150,19,1.532180208
+recent,amended,0,0,3,371,149,19,1.1399930829999998
+history,initial,1,2,3,751,292,34,2.5924000830000002
+history,amended,1,2,3,1623,567,39,3.0178974999999992
+current,initial,1,2,3,751,292,34,2.036576416999999
+current,amended,1,2,3,1192,425,39,3.369190250000001
+selective,initial,1,2,3,486,201,34,2.4432442919999993
+selective,amended,1,2,3,480,212,34,2.543149458000002

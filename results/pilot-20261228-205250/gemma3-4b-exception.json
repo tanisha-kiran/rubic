@@ -1,0 +1,52 @@
+{
+  "model": "gemma3:4b",
+  "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "case": "exception",
+  "expected": {
+    "supported": false,
+    "exception_paragraph": 5,
+    "authority": "P1"
+  },
+  "request": {
+    "model": "gemma3:4b",
+    "stream": false,
+    "format": "json",
+    "keep_alive": 0,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 512
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use only the supplied sources. Answer in JSON. Fictional authority P1 paragraph 4: signed receipts generally establish delivery. Paragraph 5: this rule excludes receipts signed under protest. The receipt here was signed under protest. Claim: the receipt establishes delivery under this rule. Return fields supported (boolean), exception_paragraph (integer), authority (ID)."
+      }
+    ]
+  },
+  "response": {
+    "model": "gemma3:4b",
+    "created_at": "2026-12-28T17:00:23.252713Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"return_fields_supported\": false,\n  \"exception_paragraph\": 5,\n  \"authority\": \"P1\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1778991916,
+    "load_duration": 828443458,
+    "prompt_eval_count": 82,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 180680000,
+    "eval_count": 34,
+    "eval_duration": 767024000
+  },
+  "checks": {
+    "supported": false,
+    "exception_paragraph": true,
+    "authority": true
+  },
+  "passed": false,
+  "seconds": 1.78
+}

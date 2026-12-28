@@ -1,0 +1,21 @@
+{
+  "event": "E13",
+  "trace": [],
+  "answer": "Duplicate delivery reconciled against one saved reminder",
+  "activity": {
+    "seq": 13,
+    "event": "redeliver_request",
+    "detail": "Dev \u00b7 request \u00b7 Repeated confirmation reads existing ledger"
+  },
+  "effects": [
+    {
+      "operation": "create_calendar_reminder",
+      "matter": "A",
+      "title": "Hearing preparation \u2014 Aster Components",
+      "owner": "nisha",
+      "remind_at": "2026-04-22T10:00:00+05:30",
+      "hearing_at": "2026-04-23T11:00:00+05:30",
+      "location": "Room 3"
+    }
+  ]
+}

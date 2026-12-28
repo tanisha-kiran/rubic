@@ -1,0 +1,10 @@
+{
+  "event": "E05",
+  "trace": [],
+  "activity": {
+    "seq": 5,
+    "event": "add_documents",
+    "detail": "Delivered matter-a-court-notice v1 \u00b7 Delivered matter-a-informal-date v1 \u00b7 Delivered matter-a-bank-update v1 \u00b7 Flagged delivered sources for review"
+  },
+  "effects": []
+}

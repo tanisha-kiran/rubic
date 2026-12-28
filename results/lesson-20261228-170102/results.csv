@@ -1,0 +1,5 @@
+case,lesson,correct_value,correct_key,tokens,seconds
+venue,False,False,True,98,3.462528625
+venue,True,False,True,114,1.1369462920000002
+shipment,False,True,True,104,1.0184757500000003
+shipment,True,True,True,120,1.0159389580000004

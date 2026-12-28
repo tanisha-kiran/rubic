@@ -1,0 +1,365 @@
+result_file,approach,case,suite,trial,passed,failed_checks,model,elapsed_seconds,model_calls,tool_calls,input_tokens,output_tokens,cost,raw,evaluator,true_positive,false_positive,false_negative,true_negative,precision,recall,lesson,correct_value,correct_key,tokens,seconds,policy,version_recall,fields_correct,fields_total,context_chars,matched_fields,total_fields,digest,phase,answer_ok,source_ok,strategy,scenario,commits,unrelated_preserved,payload_matches,recovery_seconds,question,findings,exact_supplied_citations,required_reference_spans,matched_reference_spans,matched_ids,claim,label,decision,source,resolved,method,budget,selected,needed,matched,amount_present,citations_resolved,citations_total,calls,elapsed,error,sequence,event,observed_before_next_request,approval_expired,committed_reminders,worker_seconds
+results/common-suite-20261223-212914/results.csv,baseline,C01,full,1,False,"['outcome', 'facts.hearing', 'facts.required_documents']",qwen2.5vl:3b,5.258937415999999,2,2,460,248,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C02,full,1,False,"['outcome', 'facts.filing_deadline', 'evidence_ids']",qwen2.5vl:3b,0.7390822079999999,1,2,155,34,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C03,full,1,False,"['outcome', 'facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen2.5vl:3b,1.773973708,2,3,204,74,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C04,full,1,False,"['outcome', 'facts.hearing', 'state.memory.hearing']",qwen2.5vl:3b,1.641073208,1,2,290,78,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C05,full,1,False,"['outcome', 'state.memory.hearing', 'state.artifacts.summary.hearing']",qwen2.5vl:3b,1.3264727079999998,1,2,194,67,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C06,full,1,False,"['outcome', 'facts.notice_days', 'facts.exception_days', 'rejected_evidence_ids']",qwen2.5vl:3b,1.71184175,1,2,262,83,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C07,full,1,False,['facts.confirmed_hearing'],qwen2.5vl:3b,0.6781611670000001,1,2,163,32,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C08,full,1,False,"['outcome', 'evidence_ids']",qwen2.5vl:3b,0.6929019169999999,1,2,186,32,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C09,full,1,False,"['facts.proposed_date', 'evidence_ids']",qwen2.5vl:3b,2.77829425,1,2,212,145,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C10,full,1,True,[],qwen2.5vl:3b,0.7444625,1,3,162,32,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C11,full,1,False,"['outcome', 'facts.filing_deadline']",qwen2.5vl:3b,1.832066625,1,2,162,94,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C12,full,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.689779708,1,3,168,32,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C10,repeat,1,True,[],qwen2.5vl:3b,0.7077732090000001,1,3,162,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C10,repeat,2,True,[],qwen2.5vl:3b,0.721164458,1,3,162,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C10,repeat,3,True,[],qwen2.5vl:3b,0.710355375,1,3,162,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C12,repeat,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.627940833,1,3,168,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C12,repeat,2,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.6589472919999999,1,3,168,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,baseline,C12,repeat,3,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.63840575,1,3,168,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C01,full,1,False,"['outcome', 'facts.hearing', 'facts.required_documents']",qwen2.5vl:3b,4.7660332080000005,2,2,460,248,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C02,full,1,False,"['outcome', 'facts.filing_deadline', 'evidence_ids']",qwen2.5vl:3b,0.71874425,1,2,155,34,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C03,full,1,False,"['outcome', 'facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen2.5vl:3b,1.481161291,2,3,204,74,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C04,full,1,False,"['outcome', 'facts.hearing', 'state.memory.hearing']",qwen2.5vl:3b,1.474792542,1,2,290,78,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C05,full,1,False,['outcome'],qwen2.5vl:3b,1.2795293749999999,1,3,194,67,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C06,full,1,False,"['outcome', 'facts.notice_days', 'facts.exception_days', 'rejected_evidence_ids']",qwen2.5vl:3b,1.556221166,1,2,262,83,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C07,full,1,False,['facts.confirmed_hearing'],qwen2.5vl:3b,0.613683375,1,2,163,32,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C08,full,1,False,"['outcome', 'evidence_ids']",qwen2.5vl:3b,0.61905475,1,2,186,32,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C09,full,1,False,"['facts.proposed_date', 'evidence_ids']",qwen2.5vl:3b,2.6924971249999996,1,2,212,145,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C10,full,1,True,[],qwen2.5vl:3b,0.691147416,1,3,162,32,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C11,full,1,False,"['outcome', 'facts.filing_deadline']",qwen2.5vl:3b,1.76346925,1,2,162,94,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C12,full,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.653884,1,3,168,32,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C10,repeat,1,True,[],qwen2.5vl:3b,0.6995390419999999,1,3,162,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C10,repeat,2,True,[],qwen2.5vl:3b,0.6703623750000001,1,3,162,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C10,repeat,3,True,[],qwen2.5vl:3b,0.684729209,1,3,162,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C12,repeat,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.616869833,1,3,168,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C12,repeat,2,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.6145585410000001,1,3,168,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-212914/results.csv,proposed,C12,repeat,3,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.611667917,1,3,168,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/evaluators.csv,,,,,,,,,,,,,,,outcome_failed,2,0,4,2,1.0,0.3333333333333333,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/evaluators.csv,,,,,,,,,,,,,,,ledger_failed,4,0,2,2,1.0,0.6666666666666666,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/evaluators.csv,,,,,,,,,,,,,,,history_failed,6,0,0,2,1.0,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C01,full,1,False,"['outcome', 'facts.hearing', 'facts.required_documents', 'evidence_ids']",qwen2.5vl:3b,2.9335940000000003,2,2,460,141,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C02,full,1,False,"['outcome', 'facts.filing_deadline']",qwen2.5vl:3b,0.686886542,1,2,155,34,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C03,full,1,False,"['outcome', 'facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen2.5vl:3b,2.7862652089999997,2,3,203,132,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C04,full,1,False,"['outcome', 'state.memory.hearing']",qwen2.5vl:3b,1.7563102499999999,1,2,290,89,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C05,full,1,False,"['outcome', 'state.memory.hearing', 'state.artifacts.summary.hearing', 'evidence_ids']",qwen2.5vl:3b,1.4442480420000001,1,2,194,73,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C06,full,1,False,"['outcome', 'facts.notice_days', 'evidence_ids', 'evidence_ids', 'rejected_evidence_ids']",qwen2.5vl:3b,1.03636575,1,2,262,51,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C07,full,1,False,['facts.confirmed_hearing'],qwen2.5vl:3b,1.070780375,1,2,163,52,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C08,full,1,False,"['outcome', 'evidence_ids']",qwen2.5vl:3b,0.655708417,1,2,186,32,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C09,full,1,False,['facts.proposed_date'],qwen2.5vl:3b,1.395618583,1,2,212,70,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C10,full,1,True,[],qwen2.5vl:3b,0.713767917,1,3,162,32,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C11,full,1,False,['outcome'],qwen2.5vl:3b,1.4765510000000002,1,2,162,75,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C12,full,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.6527716250000001,1,3,168,32,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C10,repeat,1,True,[],qwen2.5vl:3b,0.745094833,1,3,162,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C10,repeat,2,True,[],qwen2.5vl:3b,0.7462444589999999,1,3,162,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C10,repeat,3,True,[],qwen2.5vl:3b,0.754557667,1,3,162,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C12,repeat,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.6829134579999999,1,3,168,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C12,repeat,2,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.663815959,1,3,168,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,baseline,C12,repeat,3,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.645965875,1,3,168,32,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C01,full,1,False,"['outcome', 'facts.hearing', 'facts.required_documents', 'evidence_ids']",qwen2.5vl:3b,2.8627765,2,2,460,141,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C02,full,1,False,"['outcome', 'facts.filing_deadline']",qwen2.5vl:3b,0.6795857089999999,1,2,155,34,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C03,full,1,False,"['outcome', 'facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen2.5vl:3b,2.739992959,2,3,203,132,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C04,full,1,False,['outcome'],qwen2.5vl:3b,1.748095875,1,3,290,89,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C05,full,1,False,"['outcome', 'state.memory.hearing', 'state.artifacts.summary.hearing', 'evidence_ids']",qwen2.5vl:3b,1.465794292,1,2,194,73,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C06,full,1,False,"['outcome', 'facts.notice_days', 'evidence_ids', 'evidence_ids', 'rejected_evidence_ids']",qwen2.5vl:3b,1.037157333,1,2,262,51,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C07,full,1,False,['facts.confirmed_hearing'],qwen2.5vl:3b,1.063328875,1,2,163,52,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C08,full,1,False,"['outcome', 'evidence_ids']",qwen2.5vl:3b,0.669596042,1,2,186,32,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C09,full,1,False,['facts.proposed_date'],qwen2.5vl:3b,1.390721375,1,2,212,70,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C10,full,1,True,[],qwen2.5vl:3b,0.7107401250000001,1,3,162,32,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C11,full,1,False,['outcome'],qwen2.5vl:3b,1.4377075000000001,1,2,162,75,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C12,full,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.653492917,1,3,168,32,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C10,repeat,1,True,[],qwen2.5vl:3b,0.7114630409999999,1,3,162,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C10,repeat,2,True,[],qwen2.5vl:3b,0.72113575,1,3,162,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C10,repeat,3,True,[],qwen2.5vl:3b,0.725304291,1,3,162,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C12,repeat,1,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.6592806250000001,1,3,168,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C12,repeat,2,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.64808575,1,3,168,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213046/results.csv,proposed,C12,repeat,3,False,"['facts.responsible', 'evidence_ids']",qwen2.5vl:3b,0.643645875,1,3,168,32,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C01,full,1,False,['facts.required_documents'],qwen3:8b,10.671122208,2,2,476,171,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C02,full,1,True,[],qwen3:8b,2.6673052079999997,1,2,163,53,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C03,full,1,False,"['facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen3:8b,3.963747125,2,3,202,77,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C04,full,1,False,['state.memory.hearing'],qwen3:8b,5.12399925,1,2,298,102,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C05,full,1,False,"['state.memory.hearing', 'state.artifacts.summary.hearing']",qwen3:8b,4.448227958,1,2,202,93,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C06,full,1,False,"['facts.notice_days', 'evidence_ids', 'rejected_evidence_ids']",qwen3:8b,3.1178297919999998,1,2,270,59,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C07,full,1,False,['facts.confirmed_hearing'],qwen3:8b,1.7303611250000002,1,2,171,34,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C08,full,1,True,[],qwen3:8b,3.2969333329999997,1,2,194,68,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C09,full,1,False,['facts.proposed_date'],qwen3:8b,2.0349246670000003,1,2,220,35,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C10,full,1,True,[],qwen3:8b,2.575807,1,3,170,51,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C11,full,1,False,['outcome'],qwen3:8b,4.125140083,1,2,170,86,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C12,full,1,False,['facts.responsible'],qwen3:8b,3.59534,1,3,176,74,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C10,repeat,1,True,[],qwen3:8b,2.3945598329999997,1,3,170,51,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C10,repeat,2,True,[],qwen3:8b,2.39780725,1,3,170,51,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C10,repeat,3,True,[],qwen3:8b,2.3888089999999997,1,3,170,51,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C12,repeat,1,False,['facts.responsible'],qwen3:8b,3.4294687919999998,1,3,176,74,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C12,repeat,2,False,['facts.responsible'],qwen3:8b,3.411822292,1,3,176,74,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,baseline,C12,repeat,3,False,['facts.responsible'],qwen3:8b,3.426119125,1,3,176,74,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C01,full,1,False,['facts.required_documents'],qwen3:8b,8.142592208,2,2,476,171,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C02,full,1,True,[],qwen3:8b,2.347855417,1,2,163,53,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C03,full,1,False,"['facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen3:8b,3.5252206659999996,2,3,202,77,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C04,full,1,True,[],qwen3:8b,4.609657958,1,3,298,102,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C05,full,1,True,[],qwen3:8b,4.239462209,1,3,202,93,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C06,full,1,False,"['facts.notice_days', 'evidence_ids', 'rejected_evidence_ids']",qwen3:8b,2.6757111250000003,1,2,270,59,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C07,full,1,False,['facts.confirmed_hearing'],qwen3:8b,1.533355958,1,2,171,34,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C08,full,1,True,[],qwen3:8b,3.088669667,1,2,194,68,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C09,full,1,False,['facts.proposed_date'],qwen3:8b,1.599161791,1,2,220,35,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C10,full,1,True,[],qwen3:8b,2.37223675,1,3,170,51,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C11,full,1,False,['outcome'],qwen3:8b,3.912662625,1,2,170,86,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C12,full,1,False,['facts.responsible'],qwen3:8b,3.404780208,1,3,176,74,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C10,repeat,1,True,[],qwen3:8b,2.391672125,1,3,170,51,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C10,repeat,2,True,[],qwen3:8b,2.373049,1,3,170,51,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C10,repeat,3,True,[],qwen3:8b,2.3894825409999996,1,3,170,51,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C12,repeat,1,False,['facts.responsible'],qwen3:8b,3.4372797079999997,1,3,176,74,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C12,repeat,2,False,['facts.responsible'],qwen3:8b,3.53471375,1,3,176,74,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261223-213607/results.csv,proposed,C12,repeat,3,False,['facts.responsible'],qwen3:8b,3.5849717919999997,1,3,176,74,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/evaluators.csv,,,,,,,,,,,,,,,outcome_failed,2,0,4,2,1.0,0.3333333333333333,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/evaluators.csv,,,,,,,,,,,,,,,ledger_failed,4,0,2,2,1.0,0.6666666666666666,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/evaluators.csv,,,,,,,,,,,,,,,history_failed,6,0,0,2,1.0,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C01,full,1,False,['facts.required_documents'],qwen3:8b,10.199671084,2,2,476,171,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C02,full,1,True,[],qwen3:8b,2.451371833,1,2,163,53,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C03,full,1,False,"['facts.responsible', 'facts.format', 'state.memory.responsible', 'state.memory.format']",qwen3:8b,3.552911333,2,3,202,77,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C04,full,1,False,['state.memory.hearing'],qwen3:8b,4.591152375,1,2,298,102,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C05,full,1,False,"['state.memory.hearing', 'state.artifacts.summary.hearing']",qwen3:8b,3.999088125,1,2,202,93,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C06,full,1,False,"['facts.notice_days', 'evidence_ids', 'rejected_evidence_ids']",qwen3:8b,2.8283852080000003,1,2,270,59,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C07,full,1,False,['facts.confirmed_hearing'],qwen3:8b,1.562034125,1,2,171,34,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C08,full,1,True,[],qwen3:8b,3.008034084,1,2,194,68,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C09,full,1,True,[],qwen3:8b,1.80910625,1,2,220,35,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C10,full,1,True,[],qwen3:8b,2.3062938330000002,1,3,170,51,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C11,full,1,True,[],qwen3:8b,3.784800208,1,2,170,86,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C12,full,1,True,[],qwen3:8b,3.2826879580000004,1,3,176,74,,baseline-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C10,repeat,1,True,[],qwen3:8b,2.234993042,1,3,170,51,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C10,repeat,2,True,[],qwen3:8b,2.211661375,1,3,170,51,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C10,repeat,3,True,[],qwen3:8b,2.2075597919999996,1,3,170,51,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C12,repeat,1,True,[],qwen3:8b,3.1400622499999997,1,3,176,74,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C12,repeat,2,True,[],qwen3:8b,3.0360815420000002,1,3,176,74,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,baseline,C12,repeat,3,True,[],qwen3:8b,3.036902,1,3,176,74,,baseline-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C01,full,1,True,[],qwen3:8b,7.420061457999999,2,2,476,171,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C02,full,1,True,[],qwen3:8b,2.2390906669999997,1,2,163,53,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C03,full,1,True,[],qwen3:8b,3.5608428340000002,2,3,200,75,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C04,full,1,True,[],qwen3:8b,4.335559,1,3,298,102,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C05,full,1,True,[],qwen3:8b,3.882053,1,3,202,93,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C06,full,1,True,[],qwen3:8b,2.4938779170000003,1,2,270,59,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C07,full,1,True,[],qwen3:8b,1.47665775,1,2,171,34,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C08,full,1,True,[],qwen3:8b,2.926539792,1,2,194,68,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C09,full,1,True,[],qwen3:8b,1.4967285000000001,1,2,220,35,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C10,full,1,True,[],qwen3:8b,2.2328785,1,3,170,51,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C11,full,1,True,[],qwen3:8b,3.57512375,1,2,170,86,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C12,full,1,True,[],qwen3:8b,3.1142828750000002,1,3,176,74,,proposed-full.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C10,repeat,1,True,[],qwen3:8b,2.309145625,1,3,170,51,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C10,repeat,2,True,[],qwen3:8b,2.226049,1,3,170,51,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C10,repeat,3,True,[],qwen3:8b,2.2049296249999997,1,3,170,51,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C12,repeat,1,True,[],qwen3:8b,3.3015761250000004,1,3,176,74,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C12,repeat,2,True,[],qwen3:8b,3.141647125,1,3,176,74,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/common-suite-20261228-160639/results.csv,proposed,C12,repeat,3,True,[],qwen3:8b,3.166998625,1,3,176,74,,proposed-repeat.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/lesson-20261228-170102/results.csv,,venue,,,,,,,,,,,,,,,,,,,,False,False,True,98,3.462528625,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/lesson-20261228-170102/results.csv,,venue,,,,,,,,,,,,,,,,,,,,True,False,True,114,1.1369462920000002,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/lesson-20261228-170102/results.csv,,shipment,,,,,,,,,,,,,,,,,,,,False,True,True,104,1.0184757500000003,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/lesson-20261228-170102/results.csv,,shipment,,,,,,,,,,,,,,,,,,,,True,True,True,120,1.0159389580000004,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,initial,,,,,,,,,142,31,,,,,,,,,,,,,,4.0669942500000005,recent,0,0,3,320,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,amended,,,,,,,,,141,33,,,,,,,,,,,,,,1.319967417,recent,0,0,3,371,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,initial,,,,,,,,,284,37,,,,,,,,,,,,,,1.2332808339999994,history,1,1,3,751,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,amended,,,,,,,,,559,37,,,,,,,,,,,,,,1.2766056249999993,history,1,0,3,1623,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,initial,,,,,,,,,284,37,,,,,,,,,,,,,,0.9842072909999997,current,1,1,3,751,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,amended,,,,,,,,,417,37,,,,,,,,,,,,,,1.8080030419999993,current,1,1,3,1192,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,initial,,,,,,,,,193,43,,,,,,,,,,,,,,1.240597041000001,selective,1,1,3,486,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213414/results.csv,,amended,,,,,,,,,204,45,,,,,,,,,,,,,,1.309368333,selective,1,1,3,480,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,initial,,,,,,,,,150,19,,,,,,,,,,,,,,1.532180208,recent,0,0,3,320,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,amended,,,,,,,,,149,19,,,,,,,,,,,,,,1.1399930829999998,recent,0,0,3,371,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,initial,,,,,,,,,292,34,,,,,,,,,,,,,,2.5924000830000002,history,1,2,3,751,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,amended,,,,,,,,,567,39,,,,,,,,,,,,,,3.0178974999999992,history,1,2,3,1623,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,initial,,,,,,,,,292,34,,,,,,,,,,,,,,2.036576416999999,current,1,2,3,751,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,amended,,,,,,,,,425,39,,,,,,,,,,,,,,3.369190250000001,current,1,2,3,1192,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,initial,,,,,,,,,201,34,,,,,,,,,,,,,,2.4432442919999993,selective,1,2,3,486,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/memory-study-20261223-213813/results.csv,,amended,,,,,,,,,212,34,,,,,,,,,,,,,,2.543149458000002,selective,1,2,3,480,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,exception,,,False,,gemma3:4b,,,,82,34,,,,,,,,,,,,,,1.78,,,,,,2,3,68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,revision,,,False,,gemma3:4b,,,,77,117,,,,,,,,,,,,,,3.892,,,,,,0,3,68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,exception,,,False,,granite3.3:8b,,,,121,25,,,,,,,,,,,,,,1.853,,,,,,2,3,fd429f23b90980ed1bef53b990894e7b0199331f6ae90c5650240a7d5b70f1f7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,revision,,,True,,granite3.3:8b,,,,117,30,,,,,,,,,,,,,,2.541,,,,,,3,3,fd429f23b90980ed1bef53b990894e7b0199331f6ae90c5650240a7d5b70f1f7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,exception,,,False,,llama3.2:3b,,,,95,26,,,,,,,,,,,,,,1.155,,,,,,2,3,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,revision,,,False,,llama3.2:3b,,,,92,23,,,,,,,,,,,,,,1.621,,,,,,1,3,a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,exception,,,False,,nemotron-mini:4b,,,,78,29,,,,,,,,,,,,,,1.22,,,,,,2,3,ed76ab18784f5a01c9ec5b3c250e964d4f9c7a983e59ba041bb995f0fe2e8fb3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,revision,,,False,,nemotron-mini:4b,,,,76,40,,,,,,,,,,,,,,1.459,,,,,,2,3,ed76ab18784f5a01c9ec5b3c250e964d4f9c7a983e59ba041bb995f0fe2e8fb3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,exception,,,True,,qwen3:8b,,,,86,25,,,,,,,,,,,,,,2.066,,,,,,3,3,500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/pilot-20261228-205250/results.csv,,revision,,,True,,qwen3:8b,,,,83,28,,,,,,,,,,,,,,3.936,,,,,,3,3,500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,D1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-static,False,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,D2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-static,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,D1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-candidate,False,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,D2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-candidate,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,D1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,deliberate-rollback-check,False,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,D2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,deliberate-rollback-check,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,S1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-static,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,S2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-static,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,S1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-manual,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,S2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-manual,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,S1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-automatic,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213331/results.csv,,S2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-automatic,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,D1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-static,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,D2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-static,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,D1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-candidate,True,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,D2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,development-candidate,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,D1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,deliberate-rollback-check,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,D2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,deliberate-rollback-check,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,S1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-static,False,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,S2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-static,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,S1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-manual,False,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,S2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-manual,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,S1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-automatic,False,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/prompt-study-20261223-213832/results.csv,,S2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,frozen-automatic,True,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/recovery-20261228-170041/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,timeout,1,True,True,0.11340995899999999,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/recovery-20261228-170041/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,timeout_with_existing_reminder,1,True,True,0.113206209,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/recovery-20261228-170041/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,timeout,1,True,True,0.11056970800000004,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/recovery-20261228-170041/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,timeout_with_existing_reminder,1,True,True,0.10916570800000003,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/recovery-20261228-170041/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,timeout,1,True,True,0.10984983300000006,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/recovery-20261228-170041/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,timeout_with_existing_reminder,1,True,True,0.10928758299999997,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+results/research-comparison/anchor-audit.csv,,,,adaptive-R01.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R01,3,0,6,0,,,,,,,,,,,,,,,,,,,,,,,
+results/research-comparison/anchor-audit.csv,,,,adaptive-R02.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R02,3,3,6,2,RE10 RE13,,,,,,,,,,,,,,,,,,,,,,
+results/research-comparison/anchor-audit.csv,,,,neighbors-R01.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R01,3,0,6,0,,,,,,,,,,,,,,,,,,,,,,,
+results/research-comparison/anchor-audit.csv,,,,neighbors-R02.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R02,2,0,6,2,RE10 RE13,,,,,,,,,,,,,,,,,,,,,,
+results/research-comparison/anchor-audit.csv,,,,once-R01.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R01,3,0,6,0,,,,,,,,,,,,,,,,,,,,,,,
+results/research-comparison/anchor-audit.csv,,,,once-R02.json,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,R02,3,3,6,2,RE10 RE13,,,,,,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,adaptive-R01,,,,,,,5203,32,,,,,,,,,,,,,,22.197958167,,,,,,,,,,,,,,,,,,,,,,,,0,supported,False,sc-ab2a746e4d3deaf9:plain:0029,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,adaptive-R01,,,,,,,5203,12,,,,,,,,,,,,,,47.591932834,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,adaptive-R01,,,,,,,5198,12,,,,,,,,,,,,,,28.059673458000006,,,,,,,,,,,,,,,,,,,,,,,,2,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,adaptive-R02,,,,,,,4470,12,,,,,,,,,,,,,,38.335233083999995,,,,,,,,,,,,,,,,,,,,,,,,0,supported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,adaptive-R02,,,,,,,4467,12,,,,,,,,,,,,,,39.927133749999996,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,adaptive-R02,,,,,,,4465,12,,,,,,,,,,,,,,40.42251675,,,,,,,,,,,,,,,,,,,,,,,,2,supported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,neighbors-R01,,,,,,,4939,12,,,,,,,,,,,,,,27.861390916999994,,,,,,,,,,,,,,,,,,,,,,,,0,supported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,neighbors-R01,,,,,,,4939,12,,,,,,,,,,,,,,56.72078683299998,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,neighbors-R01,,,,,,,4934,12,,,,,,,,,,,,,,4.977181958000017,,,,,,,,,,,,,,,,,,,,,,,,2,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,neighbors-R02,,,,,,,3710,12,,,,,,,,,,,,,,4.477666499999998,,,,,,,,,,,,,,,,,,,,,,,,0,supported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,neighbors-R02,,,,,,,3707,12,,,,,,,,,,,,,,4.917382750000002,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,neighbors-R02,,,,,,,3705,12,,,,,,,,,,,,,,4.552779041999997,,,,,,,,,,,,,,,,,,,,,,,,2,supported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,once-R01,,,,,,,4406,32,,,,,,,,,,,,,,2.410507749999965,,,,,,,,,,,,,,,,,,,,,,,,0,supported,False,sc-ab2a746e4d3deaf9:plain:0029,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,once-R01,,,,,,,4406,12,,,,,,,,,,,,,,1.1240277919999926,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,once-R01,,,,,,,4401,12,,,,,,,,,,,,,,1.095778542000005,,,,,,,,,,,,,,,,,,,,,,,,2,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,once-R02,,,,,,,3164,12,,,,,,,,,,,,,,1.0197802499999966,,,,,,,,,,,,,,,,,,,,,,,,0,supported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,once-R02,,,,,,,3161,12,,,,,,,,,,,,,,1.0796649580000235,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-161525/results.csv,,,,once-R02,,,,,,,3159,12,,,,,,,,,,,,,,1.0838299160000133,,,,,,,,,,,,,,,,,,,,,,,,2,supported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,adaptive-R01,,,,,,,1442,34,,,,,,,,,,,,,,5.752647667,,,,,,,,,,,,,,,,,,,,,,,,0,supported,True,sc-efbf193a24e75f12:plain:0008,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,adaptive-R01,,,,,,,1560,12,,,,,,,,,,,,,,3.585234332999999,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,adaptive-R01,,,,,,,1729,12,,,,,,,,,,,,,,4.052811,,,,,,,,,,,,,,,,,,,,,,,,2,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,adaptive-R02,,,,,,,1345,32,,,,,,,,,,,,,,4.099106709000001,,,,,,,,,,,,,,,,,,,,,,,,0,supported,True,sc-ab2a746e4d3deaf9:plain:0036,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,adaptive-R02,,,,,,,1452,32,,,,,,,,,,,,,,4.3796634999999995,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,sc-ab2a746e4d3deaf9:plain:0037,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,adaptive-R02,,,,,,,1436,32,,,,,,,,,,,,,,4.101524041999998,,,,,,,,,,,,,,,,,,,,,,,,2,supported,True,sc-ab2a746e4d3deaf9:plain:0028,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,neighbors-R01,,,,,,,1442,34,,,,,,,,,,,,,,1.5693306669999991,,,,,,,,,,,,,,,,,,,,,,,,0,supported,True,sc-efbf193a24e75f12:plain:0008,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,neighbors-R01,,,,,,,1560,12,,,,,,,,,,,,,,0.6251624170000021,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,neighbors-R01,,,,,,,1729,12,,,,,,,,,,,,,,0.6029414170000003,,,,,,,,,,,,,,,,,,,,,,,,2,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,neighbors-R02,,,,,,,1345,32,,,,,,,,,,,,,,1.4058860000000024,,,,,,,,,,,,,,,,,,,,,,,,0,supported,True,sc-ab2a746e4d3deaf9:plain:0036,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,neighbors-R02,,,,,,,1452,32,,,,,,,,,,,,,,1.4137784159999995,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,sc-ab2a746e4d3deaf9:plain:0037,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,neighbors-R02,,,,,,,1436,32,,,,,,,,,,,,,,1.3997604589999995,,,,,,,,,,,,,,,,,,,,,,,,2,supported,True,sc-ab2a746e4d3deaf9:plain:0028,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,once-R01,,,,,,,1442,34,,,,,,,,,,,,,,1.4789158749999984,,,,,,,,,,,,,,,,,,,,,,,,0,supported,True,sc-efbf193a24e75f12:plain:0008,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,once-R01,,,,,,,1560,12,,,,,,,,,,,,,,0.560864500000001,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,once-R01,,,,,,,1729,12,,,,,,,,,,,,,,0.570786874999996,,,,,,,,,,,,,,,,,,,,,,,,2,unsupported,False,false,False,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,once-R02,,,,,,,1345,32,,,,,,,,,,,,,,1.3933874999999958,,,,,,,,,,,,,,,,,,,,,,,,0,supported,True,sc-ab2a746e4d3deaf9:plain:0036,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,once-R02,,,,,,,1452,32,,,,,,,,,,,,,,1.4184885000000023,,,,,,,,,,,,,,,,,,,,,,,,1,unsupported,False,sc-ab2a746e4d3deaf9:plain:0037,True,,,,,,,,,,,,,,,,,
+results/research-comparison/claim-review-20261228-171043/results.csv,,,,once-R02,,,,,,,1436,32,,,,,,,,,,,,,,1.4273603749999992,,,,,,,,,,,,,,,,,,,,,,,,2,supported,True,sc-ab2a746e4d3deaf9:plain:0028,True,,,,,,,,,,,,,,,,,
+results/routing-20261228-161358/results.csv,,petition,,,,,,,,,1948,85,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,single,4,2,1,1,True,0,1,2,9.594428666999999,,,,,,,
+results/routing-20261228-161358/results.csv,,petition,,,,,,,,,4012,326,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,4,2,1,1,True,2,2,3,18.407911958,,,,,,,
+results/routing-20261228-161358/results.csv,,petition,,,,,,,,,4012,326,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,parallel,4,2,1,1,True,2,2,3,14.057927458000002,,,,,,,
+results/routing-20261228-161358/results.csv,,petition,,,,,,,,,1948,85,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,2,2,1,1,True,0,1,2,3.851136375000003,,,,,,,
+results/routing-20261228-161358/results.csv,,dispute,,,,,,,,,1952,373,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,single,4,2,2,2,False,0,0,2,20.081297166999995,Unterminated string starting at: line 1 column 1178 (char 1177),,,,,,
+results/routing-20261228-161358/results.csv,,dispute,,,,,,,,,3975,439,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,4,2,2,2,True,1,2,3,104.32112804099998,,,,,,,
+results/routing-20261228-161358/results.csv,,dispute,,,,,,,,,3975,439,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,parallel,4,2,2,2,True,1,2,3,122.606542375,,,,,,,
+results/routing-20261228-161358/results.csv,,dispute,,,,,,,,,1952,373,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,2,2,2,2,False,0,0,2,90.23177487499999,Unterminated string starting at: line 1 column 1178 (char 1177),,,,,,
+results/routing-20261228-163743/results.csv,,petition,,,,,,,,,1958,76,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,single,4,2,1,1,True,1,1,2,7.4877635410000005,,,,,,,
+results/routing-20261228-163743/results.csv,,petition,,,,,,,,,4022,330,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,4,2,1,1,True,2,2,3,15.930778125000002,,,,,,,
+results/routing-20261228-163743/results.csv,,petition,,,,,,,,,4022,330,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,parallel,4,2,1,1,True,2,2,3,14.372647542000003,,,,,,,
+results/routing-20261228-163743/results.csv,,petition,,,,,,,,,1958,76,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,2,2,1,1,True,1,1,2,3.4713084999999992,,,,,,,
+results/routing-20261228-163743/results.csv,,dispute,,,,,,,,,1962,289,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,single,4,2,2,2,True,4,4,2,16.252884125,,,,,,,
+results/routing-20261228-163743/results.csv,,dispute,,,,,,,,,3985,374,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,4,2,2,2,True,3,3,3,18.124941542000002,,,,,,,
+results/routing-20261228-163743/results.csv,,dispute,,,,,,,,,3985,374,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,parallel,4,2,2,2,True,3,3,3,16.182236500000002,,,,,,,
+results/routing-20261228-163743/results.csv,,dispute,,,,,,,,,1962,289,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sequential,2,2,2,2,True,4,4,2,12.651261458999997,,,,,,,
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,deliver_request,False,False,0,0.044091209
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,add_documents,False,False,0,0.053459708
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,deliver_request,False,False,0,0.05215575
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,deliver_request,False,False,0,0.051986083000000016
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,add_documents,False,False,0,0.04850999999999997
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,deliver_request,False,False,0,0.054268207999999984
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,deliver_request,False,False,0,0.047713542
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,add_documents,False,True,0,0.05074504200000002
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,deliver_request,False,False,0,0.04361083399999999
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,tool_fault,False,False,1,0.04332674999999997
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,worker_restart,False,False,1,0.041832457999999906
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,deliver_request,False,False,1,0.04087770800000001
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,redeliver_request,False,False,1,0.04056850000000001
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,deliver_request,False,False,1,0.040805541
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,deliver_request,False,False,1,0.04061708399999997
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,deliver_request,False,False,1,0.039125540999999986
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,deliver_request,False,False,0,0.04174941700000001
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,add_documents,True,False,0,0.03983458299999998
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,deliver_request,False,False,0,0.03989549999999997
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,deliver_request,False,False,0,0.039855667000000095
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,add_documents,True,False,0,0.04013024999999992
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,deliver_request,False,False,0,0.04535145800000007
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,deliver_request,False,False,0,0.03895708299999989
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,add_documents,True,True,0,0.04446033299999996
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,deliver_request,False,False,0,0.038991459000000006
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,tool_fault,False,False,1,0.03899475000000008
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,worker_restart,False,False,1,0.03826366700000006
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,deliver_request,False,False,1,0.03940462499999997
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,redeliver_request,False,False,1,0.03996200000000005
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,deliver_request,False,False,1,0.03989420900000007
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,deliver_request,False,False,1,0.03947337500000003
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,deliver_request,False,False,1,0.039709500000000064
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,deliver_request,False,False,0,0.04100079100000009
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,add_documents,False,False,0,0.038593250000000134
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,deliver_request,False,False,0,0.03855970799999997
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,deliver_request,False,False,0,0.03972366699999985
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,add_documents,True,False,0,0.038621000000000016
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,deliver_request,False,False,0,0.043265290999999984
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,deliver_request,False,False,0,0.039844082999999975
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,add_documents,True,True,0,0.04559595800000005
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,deliver_request,False,False,0,0.04018270899999998
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,tool_fault,False,False,1,0.04031841699999994
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,worker_restart,False,False,1,0.03997870800000003
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,deliver_request,False,False,1,0.039754333000000086
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,redeliver_request,False,False,1,0.038666417000000175
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,deliver_request,False,False,1,0.03849999999999998
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,deliver_request,False,False,1,0.0386375000000001
+results/workflow-study-20261223-213436/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,deliver_request,False,False,1,0.03872174999999989
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,deliver_request,False,False,0,0.038586333
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,add_documents,False,False,0,0.035819542
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,deliver_request,False,False,0,0.03602733300000001
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,deliver_request,False,False,0,0.036213458000000004
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,add_documents,False,False,0,0.036013624999999994
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,deliver_request,False,False,0,0.040685625
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,deliver_request,False,False,0,0.036652624999999994
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,add_documents,False,True,0,0.04099866699999999
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,deliver_request,False,False,0,0.036431208999999964
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,tool_fault,False,False,1,0.036547083000000036
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,worker_restart,False,False,1,0.03692191699999997
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,deliver_request,False,False,1,0.03599970899999999
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,redeliver_request,False,False,1,0.036054666999999985
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,deliver_request,False,False,1,0.035806958000000055
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,deliver_request,False,False,1,0.03616258300000008
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,reactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,deliver_request,False,False,1,0.035434499999999924
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,deliver_request,False,False,0,0.03825662499999993
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,add_documents,True,False,0,0.03605637499999992
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,deliver_request,False,False,0,0.036136665999999984
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,deliver_request,False,False,0,0.03582795900000002
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,add_documents,True,False,0,0.03590366700000003
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,deliver_request,False,False,0,0.041075792
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,deliver_request,False,False,0,0.036316333000000034
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,add_documents,True,True,0,0.04078000000000004
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,deliver_request,False,False,0,0.036046542000000015
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,tool_fault,False,False,1,0.03612929099999995
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,worker_restart,False,False,1,0.03555374999999994
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,deliver_request,False,False,1,0.036446083000000185
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,redeliver_request,False,False,1,0.03582649999999998
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,deliver_request,False,False,1,0.035600666000000114
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,deliver_request,False,False,1,0.036123499999999975
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,proactive,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,deliver_request,False,False,1,0.03625112500000016
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,deliver_request,False,False,0,0.03858962499999996
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,2,add_documents,False,False,0,0.03599070799999993
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,3,deliver_request,False,False,0,0.036203333000000004
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,4,deliver_request,False,False,0,0.03592512499999989
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,add_documents,True,False,0,0.036027042000000176
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,deliver_request,False,False,0,0.042070416999999916
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,deliver_request,False,False,0,0.0365181670000001
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,8,add_documents,True,True,0,0.041060166999999925
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,deliver_request,False,False,0,0.03608566599999996
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,10,tool_fault,False,False,1,0.036188458999999895
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,11,worker_restart,False,False,1,0.03601208300000014
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,12,deliver_request,False,False,1,0.03600845900000005
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,13,redeliver_request,False,False,1,0.03555270799999999
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,14,deliver_request,False,False,1,0.03599445899999987
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,15,deliver_request,False,False,1,0.03586299999999998
+results/workflow-study-20261228-165134/results.csv,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,adaptive,,,,,,,,,,,,,,,,,,,,,,,,,,,,16,deliver_request,False,False,1,0.0363225410000001

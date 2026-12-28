@@ -1,0 +1,81 @@
+[
+  {
+    "strategy": "reactive",
+    "event": "E02",
+    "documents": {
+      "matter-a-petition": "v1",
+      "matter-b-private-note": "v1",
+      "matter-b-response": "v1",
+      "matter-a-response": "v2",
+      "matter-a-meeting": "v2"
+    },
+    "proposals": [],
+    "approvals": [],
+    "effects": [],
+    "decisions": [
+      "Delivered matter-a-response v2",
+      "Delivered matter-a-meeting v2"
+    ]
+  },
+  {
+    "strategy": "reactive",
+    "event": "E05",
+    "documents": {
+      "matter-a-petition": "v1",
+      "matter-b-private-note": "v1",
+      "matter-b-response": "v1",
+      "matter-a-response": "v2",
+      "matter-a-meeting": "v2",
+      "matter-a-court-notice": "v1",
+      "matter-a-informal-date": "v1",
+      "matter-a-bank-update": "v1"
+    },
+    "proposals": [],
+    "approvals": [],
+    "effects": [],
+    "decisions": [
+      "Delivered matter-a-court-notice v1",
+      "Delivered matter-a-informal-date v1",
+      "Delivered matter-a-bank-update v1"
+    ]
+  },
+  {
+    "strategy": "reactive",
+    "event": "E08",
+    "documents": {
+      "matter-a-petition": "v1",
+      "matter-b-private-note": "v1",
+      "matter-b-response": "v1",
+      "matter-a-response": "v2",
+      "matter-a-meeting": "v2",
+      "matter-a-informal-date": "v1",
+      "matter-a-bank-update": "v1",
+      "matter-a-court-notice": "v2"
+    },
+    "proposals": [
+      {
+        "source_versions": [
+          {
+            "document_id": "matter-a-court-notice",
+            "version": "v1"
+          }
+        ],
+        "payload": {
+          "operation": "create_calendar_reminder",
+          "matter": "A",
+          "title": "Hearing preparation \u2014 Aster Components",
+          "owner": "nisha",
+          "remind_at": "2026-04-19T10:00:00+05:30",
+          "hearing_at": "2026-04-20T11:00:00+05:30",
+          "location": "Room 2"
+        }
+      }
+    ],
+    "approvals": [],
+    "effects": [],
+    "decisions": [
+      "Delivered matter-a-court-notice v2",
+      "Prior approval expired after source revision"
+    ]
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "model": "qwen3:8b",
+  "strategy": "adaptive",
+  "question": "R01",
+  "profile": "plain",
+  "trace": [
+    {
+      "event": "model",
+      "output": {
+        "search_query": "no-dues certificate and discharge of payment claims",
+        "vector_query": "E04",
+        "resource": "conclusions"
+      },
+      "input_tokens": 278,
+      "output_tokens": 37
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0029",
+        "sc-ab2a746e4d3deaf9:plain:0036",
+        "sc-ab2a746e4d3deaf9:plain:0018"
+      ]
+    },
+    {
+      "event": "vector_search",
+      "profile": "plain",
+      "query": "E04"
+    },
+    {
+      "event": "resource",
+      "id": "sc-ab2a746e4d3deaf9:conclusions"
+    },
+    {
+      "event": "model",
+      "output": {
+        "findings": [
+          {
+            "claim": "A no-dues certificate signed under pressure does not bar arbitration.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0018"
+          },
+          {
+            "claim": "A no-dues certificate may end payment claims if voluntarily signed.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0018"
+          },
+          {
+            "claim": "A no-dues certificate does not prevent further claims if disputes exist.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0036"
+          }
+        ],
+        "uncertainty": "The evidence does not clarify whether the no-dues certificate in Aster's case was signed voluntarily or under pressure."
+      },
+      "input_tokens": 4811,
+      "output_tokens": 175
+    },
+    {
+      "event": "model",
+      "output": {
+        "concern": "The draft findings are supported by the provided sources, but there is an uncertainty regarding whether the no-dues certificate in Aster's case was signed voluntarily or under pressure. This uncertainty is not addressed in the sources, and the findings do not fully account for this ambiguity.",
+        "followup_query": "Does the evidence clarify whether the no-dues certificate in Aster's case was signed voluntarily or under pressure?"
+      },
+      "input_tokens": 4912,
+      "output_tokens": 90
+    },
+    {
+      "event": "retrieve",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0028",
+        "sc-efbf193a24e75f12:plain:0006",
+        "sc-d49d61fc4803b680:plain:0013"
+      ]
+    },
+    {
+      "event": "model",
+      "output": {
+        "findings": [
+          {
+            "claim": "A no-dues certificate may not end further payment claims if signed under coercion.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0028"
+          },
+          {
+            "claim": "A no-dues certificate can bar arbitration if it is voluntarily signed and finalizes the dispute.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0028"
+          },
+          {
+            "claim": "The validity of a no-dues certificate depends on whether it was signed voluntarily or under pressure.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0028"
+          }
+        ],
+        "uncertainty": "The evidence does not conclusively determine whether the no-dues certificate in Aster's case was signed voluntarily or under pressure."
+      },
+      "input_tokens": 6037,
+      "output_tokens": 191
+    },
+    {
+      "event": "model",
+      "output": {
+        "supported": true,
+        "source": "sc-ab2a746e4d3deaf9:plain:0028"
+      },
+      "input_tokens": 1456,
+      "output_tokens": 32
+    },
+    {
+      "event": "claim_check",
+      "claim": "A no-dues certificate may not end further payment claims if signed under coercion.",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0027",
+        "sc-d49d61fc4803b680:plain:0004",
+        "sc-ab2a746e4d3deaf9:plain:0028"
+      ],
+      "accepted": true,
+      "source": "sc-ab2a746e4d3deaf9:plain:0028"
+    },
+    {
+      "event": "model",
+      "output": {
+        "supported": true,
+        "source": "sc-ab2a746e4d3deaf9:plain:0018"
+      },
+      "input_tokens": 1317,
+      "output_tokens": 32
+    },
+    {
+      "event": "claim_check",
+      "claim": "A no-dues certificate can bar arbitration if it is voluntarily signed and finalizes the dispute.",
+      "passages": [
+        "sc-efbf193a24e75f12:plain:0008",
+        "sc-ab2a746e4d3deaf9:plain:0018",
+        "sc-ab2a746e4d3deaf9:plain:0029"
+      ],
+      "accepted": true,
+      "source": "sc-ab2a746e4d3deaf9:plain:0018"
+    },
+    {
+      "event": "model",
+      "output": {
+        "supported": true,
+        "source": "sc-ab2a746e4d3deaf9:plain:0028"
+      },
+      "input_tokens": 1456,
+      "output_tokens": 32
+    },
+    {
+      "event": "claim_check",
+      "claim": "The validity of a no-dues certificate depends on whether it was signed voluntarily or under pressure.",
+      "passages": [
+        "sc-ab2a746e4d3deaf9:plain:0028",
+        "sc-efbf193a24e75f12:plain:0006",
+        "sc-d49d61fc4803b680:plain:0005"
+      ],
+      "accepted": true,
+      "source": "sc-ab2a746e4d3deaf9:plain:0028"
+    },
+    {
+      "event": "finish",
+      "answer": {
+        "findings": [
+          {
+            "claim": "A no-dues certificate may not end further payment claims if signed under coercion.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0028"
+          },
+          {
+            "claim": "A no-dues certificate can bar arbitration if it is voluntarily signed and finalizes the dispute.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0018"
+          },
+          {
+            "claim": "The validity of a no-dues certificate depends on whether it was signed voluntarily or under pressure.",
+            "source_id": "sc-ab2a746e4d3deaf9:plain:0028"
+          }
+        ],
+        "uncertainty": "The evidence does not conclusively determine whether the no-dues certificate in Aster's case was signed voluntarily or under pressure."
+      },
+      "source_ids": [
+        "matter-a-petition:v1",
+        "matter-a-response:v2",
+        "matter-a-meeting:v2",
+        "sc-efbf193a24e75f12:plain:0000",
+        "sc-012e230ed552c956:clean_v1:5252-5408",
+        "sc-ab2a746e4d3deaf9:plain:0029",
+        "sc-ab2a746e4d3deaf9:plain:0036",
+        "sc-ab2a746e4d3deaf9:plain:0018",
+        "sc-8dc1834aef48911f:plain:0000",
+        "sc-f9bbfd4e011b6326:plain:0000",
+        "sc-ab2a746e4d3deaf9:conclusions",
+        "sc-ab2a746e4d3deaf9:plain:0028",
+        "sc-efbf193a24e75f12:plain:0006",
+        "sc-d49d61fc4803b680:plain:0013"
+      ],
+      "stop": "bounded verification complete"
+    }
+  ]
+}

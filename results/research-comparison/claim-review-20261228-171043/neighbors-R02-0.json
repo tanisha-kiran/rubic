@@ -1,0 +1,56 @@
+{
+  "request": {
+    "model": "qwen3:8b",
+    "stream": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "supported": {
+          "type": "boolean"
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "supported",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "temperature": 0,
+      "num_ctx": 8192,
+      "num_predict": 100
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "Is the claim supported by the supplied evidence? Cite the exact matching source ID. Return false if uncertain."
+      },
+      {
+        "role": "user",
+        "content": "{\"claim\": \"Boghara\\u2019s voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure.\", \"evidence\": {\"sc-ab2a746e4d3deaf9:plain:0037\": \". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\\n\\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\\n\\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \\\"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\\\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an\", \"sc-ab2a746e4d3deaf9:plain:0024\": \"he parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the Arbitration clause. If this is permitted the sanctity of contract, the settlement also being a contract, would be wholly lost and it would be open to one party to take the benefit under the settlement and then to question the same on the ground of mistake without having the settlement set aside. In the circumstances, we think that in the instant case since the dispute or difference was finally settled and payments were made as per the settlement, it was not open to the respondent unilaterally to treat the settlement as non est and proceed to invoke the Arbitration clause.\\\"\\n\\n[emphasis supplied] 22.4) What requires to be noticed is that in Nav Bharat Builders and Nathani Steels, this court on examination of facts, was satisfied that there were negotiations and voluntary settlement of all pending disputes, and the contract was discharged by accord and satisfaction. In P. K. Ramaiah, the Court was satisfied that there was a voluntary acceptance of the measurements and full and final payment of the amount found due, resulting in discharge of the contract, leaving no outstanding claim or pending dispute. In those circumstances, this Court held that after such voluntary accord and satisfaction or discharge of the contract, there could be no arbitrable disputes. 23. We may next refer to the decisions relied on by the respondent: 23.1) In Damodar Valley Corporation, the question that arose for consideration of this Court was as follows: \\\"where one of the parties refers a dispute or disputes to arbitration and the other party takes a plea that there was a final settlement of all claims, is the Court, on an application under Sections 9(b) and 33 of the Act, entitled to enquire into the truth and validity of the averment as to whether there was or was not a final settlement on the ground that if that was proved it would bar a reference to the arbitration inasmuch as the arbitr\", \"sc-ab2a746e4d3deaf9:plain:0036\": \"of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writing settling all the pending claims and disputes. On such settlement, the amount agreed is paid and the contractor also issues a discharge voucher/no claim certificate/full and final receipt. After the contract is discharged by 43 such accord and satisfaction, neither the contract nor any dispute survives for consideration. There cannot be any reference of any dispute to arbitration thereafter. (iii) A contractor executes the work and claims payment of say Rupees Ten Lakhs as due in terms of the contract. The employer admits the claim only for Rupees six lakhs and informs the contractor either in writing or orally that unless the contractor gives a discharge voucher in the prescribed format acknowledging receipt of Rupees Six Lakhs in full and final satisfaction of the contract, payment of the admitted amount will not be released. The contractor who is hard pressed for funds and keen to get the admitted amount released, signs on the dotted line either in a printed form or otherwise, stating that the amount is received in full and final settlement. In such a case, the discharge is under economic duress on account of coercion employed by the employer. Obviously, the discharge voucher cannot be considered to be voluntary or as having resulted in discharge of the contract by accord and satisfaction. It will not be a bar to arbitration. (iv) An insured makes a claim for loss suffered. The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the cla\"}}"
+      }
+    ],
+    "think": false
+  },
+  "response": {
+    "model": "qwen3:8b",
+    "created_at": "2026-12-28T11:41:13.326195Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\"supported\": true, \"source\": \"sc-ab2a746e4d3deaf9:plain:0036\"}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 1400753417,
+    "load_duration": 559125,
+    "prompt_eval_count": 1345,
+    "prompt_eval_cached_count": 1344,
+    "prompt_eval_duration": 48027000,
+    "eval_count": 32,
+    "eval_duration": 1308967000
+  },
+  "followup": true
+}

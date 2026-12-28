@@ -1,0 +1,7 @@
+strategy,scenario,commits,unrelated_preserved,payload_matches,recovery_seconds
+reactive,timeout,1,True,True,0.11340995899999999
+reactive,timeout_with_existing_reminder,1,True,True,0.113206209
+proactive,timeout,1,True,True,0.11056970800000004
+proactive,timeout_with_existing_reminder,1,True,True,0.10916570800000003
+adaptive,timeout,1,True,True,0.10984983300000006
+adaptive,timeout_with_existing_reminder,1,True,True,0.10928758299999997

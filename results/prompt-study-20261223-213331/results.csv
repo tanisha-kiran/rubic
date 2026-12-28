@@ -1,0 +1,13 @@
+phase,case,answer_ok,source_ok
+development-static,D1,False,False
+development-static,D2,True,False
+development-candidate,D1,False,False
+development-candidate,D2,True,False
+deliberate-rollback-check,D1,False,False
+deliberate-rollback-check,D2,True,False
+frozen-static,S1,True,False
+frozen-static,S2,True,False
+frozen-manual,S1,True,False
+frozen-manual,S2,True,False
+frozen-automatic,S1,True,False
+frozen-automatic,S2,True,False
